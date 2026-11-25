@@ -48,6 +48,8 @@ function selectPage(page) {
   draw();
 }
 
+const prefetched = new Set();
+
 function drawPage(button, page, action) {
   const image = button.firstElementChild;
   button.classList.toggle('empty', page === null);
@@ -56,8 +58,37 @@ function drawPage(button, page, action) {
     button.removeAttribute('aria-label');
     return;
   }
+  prefetched.add(data.pages[page]);
   if (image.getAttribute('src') !== data.pages[page]) image.src = data.pages[page];
   button.setAttribute('aria-label', `第 ${page + 1} 页，${action}`);
+}
+
+// Warm the images of the next two spreads while the browser is idle so a page
+// turn does not have to wait for the network. Late pages are skipped and every
+// URL is requested once at low priority.
+function prefetchUpcoming() {
+  const pending = [];
+  for (let step = 1; step <= 2; step += 1) {
+    const view = views[index + step];
+    if (!view) break;
+    for (const page of view) {
+      if (page === null) continue;
+      const url = data.pages[page];
+      if (!prefetched.has(url)) pending.push(url);
+    }
+  }
+  if (!pending.length) return;
+  for (const url of pending) prefetched.add(url);
+  const load = () => {
+    for (const url of pending) {
+      const image = new Image();
+      image.decoding = 'async';
+      if ('fetchPriority' in image) image.fetchPriority = 'low';
+      image.src = url;
+    }
+  };
+  if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 2500 });
+  else setTimeout(load, 400);
 }
 
 function draw() {
@@ -71,6 +102,7 @@ function draw() {
   right.disabled = second === null || next.disabled;
   fitSpread.hidden = !phone.matches;
   counter.textContent = `${views[index].filter(page => page !== null).map(page => page + 1).join('–')} / ${data.pages.length}`;
+  prefetchUpcoming();
 }
 
 async function decodedPage(page) {

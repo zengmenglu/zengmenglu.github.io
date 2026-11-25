@@ -43,14 +43,14 @@ def nav(active):
     return f'<header class="masthead"><a class="wordmark" href="/">梦空间</a><nav aria-label="主导航">{links}</nav></header>'
 
 
-def document(title, name, body, script):
+def document(title, name, body, script, head=''):
     return f'''<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{escape(title)}</title>
-<meta name="theme-color" content="#111a30">
+<meta name="theme-color" content="#111a30">{head}
 <link rel="stylesheet" href="{ASSETS}site.css">
 <script src="{ASSETS}{script}" defer></script>
 </head>
@@ -154,7 +154,7 @@ def reader(book, pages):
  <div class="reader-stage" id="reader-stage">
    <div class="reader-spread" id="reader-spread" data-position="cover">
      <button type="button" id="reader-left" class="reader-page empty" disabled><img alt="" draggable="false"></button>
-     <button type="button" id="reader-right" class="reader-page" aria-label="第 1 页，翻到下一页"><img src="{first}" alt="" draggable="false"></button>
+     <button type="button" id="reader-right" class="reader-page" aria-label="第 1 页，翻到下一页"><img src="{first}" alt="" draggable="false" fetchpriority="high" decoding="async"></button>
    </div>
  </div>
  <nav class="reader-controls" aria-label="绘本翻页">
@@ -163,7 +163,8 @@ def reader(book, pages):
    <button type="button" id="next-page">下一页 ›</button>
  </nav>
 </main>
-<script type="application/json" id="reader-data">{data}</script>''', 'reader.js')
+<script type="application/json" id="reader-data">{data}</script>''', 'reader.js',
+                    head=f'<link rel="preload" as="image" href="{first}" fetchpriority="high">')
 
 
 def build(root, out, note_source):
