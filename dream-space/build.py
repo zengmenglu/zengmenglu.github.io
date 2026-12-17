@@ -45,7 +45,7 @@ def nav(active):
     return f'''<header class="masthead"><a class="wordmark" href="/">梦空间</a><nav aria-label="主导航">
 {link('/', '首页', 'home')}
 <details class="book-nav">
-  <summary>绘本<span aria-hidden="true">▾</span></summary>
+  <summary>绘本</summary>
   <div class="book-links">{categories}</div>
 </details>
 {link('/gitbook/', '笔记', 'notes')}

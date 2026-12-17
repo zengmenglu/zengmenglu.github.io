@@ -19,28 +19,31 @@ img { display: block; max-width: 100%; }
 .masthead {
   position: relative; z-index: 2; display: flex; align-items: stretch; justify-content: space-between;
   min-height: 62px; gap: 14px; padding-inline: clamp(19px, 4vw, 64px);
-  background: #0d172bef; border-bottom: 1px solid #f3d2a126;
+  --header-bg: #0d172b;
+  --header-edge: 1px solid #f3d2a126;
+  background: var(--header-bg); border-bottom: var(--header-edge);
 }
 .wordmark { align-self: center; font: 600 clamp(20px, 3vw, 27px)/1.15 var(--serif); white-space: nowrap; }
 .masthead nav { display: flex; gap: clamp(10px, 3vw, 39px); align-items: stretch; }
 .masthead nav a { position: relative; display: grid; place-items: center; white-space: nowrap; font-size: 14px; }
 .book-nav { position: relative; }
 .book-nav summary {
-  display: flex; align-items: center; gap: 5px; height: 100%; font-size: 14px;
+  display: flex; align-items: center; height: 100%; font-size: 14px;
   cursor: pointer; list-style: none;
 }
 .book-nav summary::-webkit-details-marker { display: none; }
-.book-nav[open] summary span { transform: rotate(180deg); }
 .book-links {
   position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
-  padding: 5px; background: var(--navy); border: 1px solid var(--line);
-  border-radius: 10px; box-shadow: 0 8px 24px #0005;
+  padding: 5px; background: var(--header-bg);
+  border: var(--header-edge); border-top: 0; border-radius: 0 0 10px 10px;
+  box-shadow: 0 6px 10px -6px #0004;
+  clip-path: inset(0 -16px -16px);
 }
 .book-links a { padding: 10px 20px; border-radius: 6px; }
 .book-links a:hover, .book-links a:focus-visible { background: #f0cc991a; }
 .book-nav[open] summary, .book-nav:has([aria-current]) summary,
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--gold); }
-.book-nav:has([aria-current]) summary::after, .masthead nav > a[aria-current]::after {
+.book-nav:not([open]):has([aria-current]) summary::after, .masthead nav > a[aria-current]::after {
   content: ""; position: absolute; inset: auto 0 0; height: 2px; background: var(--gold);
 }
 .home { min-height: 100vh; isolation: isolate; position: relative; }
