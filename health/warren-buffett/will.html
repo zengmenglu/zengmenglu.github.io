@@ -1,0 +1,1106 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>巴菲特遗嘱 · 中英精读</title><style>*{box-sizing:border-box}
+:root{--navy:#174776;--sky:#6fb3e3;--ink:#1d2b3c;--muted:#53687e;--line:#dbe4ee;--paper:#ffffff;--size:19px;--leading:1.82}
+body{margin:0;background:#f4f7fb;color:var(--ink);font:14px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.controls,.sidehead,.tag,.pair,.navitem,button{display:flex;align-items:center}
+button,a{color:inherit;text-decoration:none;cursor:pointer;border:0;background:none;padding:0;font:inherit;gap:6px}
+#mode:hover{background:#0e305a}
+::selection{background:#c1ddfa;color:#102d52}
+button:hover,a:hover{color:#1264ac}
+svg{width:18px;height:18px;flex:none}
+.layout{display:grid;max-width:1700px;margin:auto;grid-template-columns:clamp(235px,19vw,300px) minmax(0,1fr);grid-template-rows:52px auto}
+.controls{position:sticky;top:0;grid-area:1/2;justify-self:end;justify-content:flex-end;gap:18px;padding:0 20px;background:var(--paper);border-bottom-left-radius:12px;color:var(--navy);z-index:2}
+.controls button{padding:7px 4px}
+#mode{background:var(--navy);color:white;border-radius:6px;padding-inline:10px}
+#mode:after{content:"⇄";font-size:17px;line-height:1}
+nav,aside{position:sticky;display:flex;flex-direction:column;background:#f4f7fb}
+nav{top:0;height:100dvh;grid-area:1/1/3/2}
+main{grid-area:1/2/3/3}
+#reader,.ending{max-width:850px;margin-inline:auto}
+aside{display:none;background:#f2f6fa;top:52px;height:calc(100dvh - 52px);grid-area:1/3/3/4}
+aside.show{display:flex}
+@media(min-width:1151px){.layout:has(aside.show) .controls{grid-area:1/3;background:#f2f6fa}.layout:has(aside.show) aside{grid-area:2/3}.layout:has(aside.show){grid-template-columns:clamp(235px,19vw,300px) minmax(0,1fr) clamp(310px,25vw,420px)}}
+.sidehead{height:66px;flex:none;margin:0 22px;justify-content:space-between;border-bottom:1px solid var(--line)}
+#list,#detail{overflow:auto;scrollbar-width:thin;scrollbar-color:#c3d3e3 transparent;overscroll-behavior:contain}
+#list{padding:16px 12px;flex:1}
+.navitem{width:100%;text-align:left;gap:12px;border-radius:7px;padding:10px 12px}
+.navitem span{font:14px Georgia;color:#60758d;min-width:22px}
+.navitem.on,.navitem:hover{background:#e0edfa;color:var(--navy)}
+.navitem.on{font-weight:bold;background:var(--navy);color:white}
+.navitem.on span{color:#d6eaff}
+footer{padding:14px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer b{float:right;color:var(--navy)}
+main{background:var(--paper);border-inline:1px solid var(--line);padding:42px clamp(26px,4vw,75px) 70px;min-width:0}
+.ending,.quiet{color:var(--muted);font-size:13px}
+section{scroll-margin-top:58px}
+h2{font: bold 22px "Songti SC",serif;color:var(--navy);margin:34px 0 14px;display:flex;align-items:center;gap:13px}
+h2 span{font:16px Georgia;color:#28659a;border-right:1px solid var(--line);padding-right:13px}
+h2:after{content:"";flex:1;height:1px;background:var(--line)}
+article{position:relative;scroll-margin-top:58px;margin:14px 0 21px;border-radius:3px}
+article:target,article.flash{outline:5px solid #dfeefe;background:#dfeefe}
+article p{margin:0;cursor:pointer;overflow-wrap:anywhere}
+.en{font:var(--size)/var(--leading) Georgia,"Times New Roman",serif}
+.zh{font:calc(var(--size) - 2px)/var(--leading) "Songti SC",STSong,serif;display:none}
+article.open .zh,.m1 .zh,.m2 .zh{display:block}
+.m0 article.open .zh,.m1 .zh,.m2 article.open .en{border-left:3px solid #4485bd;padding:9px 15px;background:#eff6fd;margin:10px 0;color:#223e5b}
+.m2 article:not(.open) .en,.m1 article.open .zh{display:none}
+
+mark{background:var(--t);color:inherit;border-bottom:1px solid var(--b);cursor:pointer;border-radius:2px}
+mark:hover,mark.active{box-shadow:0 2px var(--b);filter:saturate(1.6)}
+.c0{--t:#faebbc;--b:#c99731}.c1{--t:#d8ebdc;--b:#468969}.c2{--t:#dfebf8;--b:#6996bf}.c3{--t:#eae2f7;--b:#9676b9}.c4{--t:#fbe3d1;--b:#ca8050}.c5{--t:#e0e8f1;--b:#738da9}
+.sidehead strong{display:flex;align-items:center;gap:9px;color:var(--navy);font-size:17px;margin-right:auto}
+.sidehead button{padding:6px}
+#detail{padding:24px clamp(18px,2vw,36px) 60px}
+.tag{gap:11px;font-size:12px;color:#50657b}
+.tag b{background:var(--t);padding:3px 9px;border-radius:4px;color:#263a50}
+h3{font:bold 24px/1.4 "Songti SC",serif;color:#102e53;margin:17px 0}
+h4{margin:21px 0 6px;color:var(--navy);font-size:14px}
+#detail p{font-size:15px;line-height:1.85;margin:0;color:#384b62}
+.chart{padding:16px;background:#ffffff;border:1px solid var(--line);border-radius:12px;margin:17px 0}
+.ring{background:conic-gradient(var(--navy) 0 90%,var(--sky) 90%);width:132px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;margin:4px auto 18px}
+.ring span{border-radius:50%;background:var(--paper);display:grid;place-items:center;width:71%;height:71%;font:italic 24px Georgia;color:var(--navy)}
+.pair{justify-content:space-between;gap:7px;padding:4px 0;font-size:13px}
+.dot{content:"";border-radius:50%;width:8px;height:8px;flex:none;background:var(--b)}
+.pair b{margin-left:auto}
+.link{display:block;color:var(--navy);text-decoration:underline;text-underline-offset:4px;margin:13px 0;text-align:left}
+#menu,#shade{display:none}
+#shade{background:#0c223e55}
+input{font:inherit;accent-color:var(--navy);max-width:100%}
+label{display:flex;align-items:center;gap:8px;padding:6px 0}
+.bar{height:8px;background:var(--b);border-radius:4px;margin:5px 0 14px}
+.ending{border-top:1px solid var(--line);padding-top:20px;margin-top:45px}
+@media(max-width:1150px){
+ aside.show{position:fixed;top:0;height:100dvh;right:0;width:380px;max-width:96vw;z-index:11}
+ #shade.show{display:block;position:fixed;inset:0;z-index:9}
+}
+@media(max-width:800px){
+ :root{--size:18px}
+ .layout{display:block}
+ .controls{height:52px;background:var(--paper);justify-content:flex-end;gap:18px}
+ #menu{display:flex;margin-right:auto}
+ nav{display:none}
+ nav.show{display:flex;position:fixed;left:0;top:0;height:100dvh;width:285px;z-index:11}
+ article,section{scroll-margin-top:68px}
+ main{padding:0 24px 70px;display:flow-root}
+ aside.show{height:80dvh;top:auto;bottom:0;width:100%;max-width:none;border-radius:18px 18px 0 0}
+ .sidehead{height:54px}h2{font-size:19px}
+}
+.flow{text-align:center;color:var(--navy)}
+.flow>div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.flow button{background:#e6f0fb;text-align:center;padding:8px;border-radius:5px;font-size:13px;text-decoration:none}
+summary{cursor:pointer;color:var(--navy)}
+
+</style></head>
+<body>
+<div class="layout">
+<div class="controls">
+<button id="menu" data-icon="menu">目录</button>
+<button id="mode" aria-live="polite">英文</button>
+</div>
+<nav><div class="sidehead"><strong>目录</strong></div><div id="list"></div><footer>阅读进度 <b id="percent"></b></footer></nav>
+<main>
+<div id="reader"></div>
+<div class="ending">译文与批注仅供研读，原文请以扫描件为准。签署日期按手写内容转录，文末另附未填写的宣誓格式。本文不核实文件的法律效力，也不构成投资或法律建议。</div>
+</main>
+<aside><div class="sidehead"><strong data-icon="pen">精读批注</strong><button class="close" data-icon="close" aria-label="关闭批注"></button></div><div id="detail"></div></aside>
+</div>
+<div id="shade"></div>
+<script>const rows=[
+ {
+  "id": 1,
+  "en": "I, WARREN E. BUFFETT, of Omaha, Nebraska, declare this to be my last will and testament.",
+  "zh": "本人沃伦·E·巴菲特（Warren E. Buffett），居于内布拉斯加州奥马哈市，声明本文件为本人最后的遗嘱。",
+  "ch": 0
+ },
+ {
+  "id": 2,
+  "en": "FIRST: I revoke all wills and codicils that I have heretofore made.",
+  "zh": "本人撤销此前订立的全部遗嘱及遗嘱补充文件。",
+  "ch": 1
+ },
+ {
+  "id": 3,
+  "en": "SECOND: (A) I appoint my children, HOWARD G. BUFFETT, SUSAN A. BUFFETT, and PETER A. BUFFETT, as executors of this will. There shall at all times be three individuals serving as executors hereunder. If any child of mine shall not survive me, shall elect not to serve hereunder or shall cease to serve as an executor, I appoint ALLEN M. GREENBERG as the substitute or successor to such child. My executors acting hereunder shall at all times maintain in effect, by instrument signed and acknowledged by all of them, a designation of at least three individuals to serve as executors hereunder (after taking into account my appointment of Allen M. Greenberg as the first person to act as a substitute or successor) in the event one or more of my executors then serving shall cease to serve. I suggest, but do not direct, that TED WESCHLER and/or REBECCA QUICK be considered as substitute or successor executors. If at any time for any reason there shall be no individual in office as executor of this will, I appoint as executors of this will such three individuals who shall be designated by the Board of Directors of Berkshire Hathaway Inc. Notwithstanding any other provision hereof, as a condition precedent to the qualification of any person to serve as an executor, such person shall comply with the terms of Subdivision (E) of this Article.",
+  "zh": "(A) 我指定子女霍华德·G·巴菲特、苏珊·A·巴菲特和彼得·A·巴菲特为遗嘱执行人。任何时候均应由三名自然人担任。如有子女未在我去世后生存、选择不任职或不再任职，我指定艾伦·M·格林伯格替代或接任。在任执行人须共同签署并正式确认书面文件，始终指定至少三名候补人选，以备一人或多人离任，并须考虑我已指定格林伯格为第一替补。我建议考虑泰德·韦施勒和／或丽贝卡·奎克，但不作强制要求。若因任何原因出现全体职位空缺，我指定由伯克希尔·哈撒韦公司董事会选定的三名自然人出任。无论本遗嘱其他条款如何规定，任何人均须先满足本条 E 款方可担任执行人。",
+  "ch": 2
+ },
+ {
+  "id": 4,
+  "en": "(B) I appoint ALLEN M. GREENBERG, or if he shall for any reason fail to take office or cease to serve, TED WESCHLER, as trustee of any trust created under Article NINTH hereof; provided, however, that no such individual shall qualify as a trustee of such trust unless he shall have agreed in writing to serve as such trustee without compensation.",
+  "zh": "(B) 我指定艾伦·M·格林伯格担任第九条所设信托的受托人。如他因任何原因未就任或离任，则由泰德·韦施勒担任。两人均须书面同意无偿任职，方有资格担任。",
+  "ch": 2
+ },
+ {
+  "id": 5,
+  "en": "(C) With respect to each trust created hereunder (other than under Article NINTH hereof), I appoint ALLEN M. GREENBERG, or if he shall for any reason fail to take office or cease to serve, TED WESCHLER, as trustee; provided, however, that no such individual shall qualify as a trustee of such trust unless he shall have agreed to serve without compensation. Subject to the provisions of the preceding sentence, any person in office as trustee of any trust hereunder (other than any trust created under Article NINTH hereof) may at any time appoint an individual to serve as his successor as trustee of such trust effective upon his ceasing to serve as trustee. Any such appointment shall be made by written instrument signed and acknowledged by the person authorized to make such appointment; provided, however, that such person shall have the right to revoke any such designation by executing a substitute instrument of designation at any time before such appointment shall take effect.",
+  "zh": "(C) 对于第九条以外依本遗嘱设立的每一信托，我指定艾伦·M·格林伯格为受托人。如他因任何原因未就任或离任，则由泰德·韦施勒担任，任职者须同意无偿服务。在此前提下，除第九条信托外，任何在任受托人随时可指定一名自然人在其离任时接任。指定须由有权指定者签署并正式确认书面文件，在生效前可随时签署新的指定文件撤销原指定。",
+  "ch": 2
+ },
+ {
+  "id": 7,
+  "en": "(D) If at any time for any reason there shall not be any trustee of any trust hereunder in office and if no successor designated as provided by the foregoing provisions hereof shall be willing and able to serve, I appoint such individual who shall be designated by the Board of Directors of Berkshire Hathaway Inc.; provided, however, that no such individual shall qualify as a trustee of such trust unless he shall have agreed to serve without compensation.",
+  "zh": "(D) 如任何信托因任何原因无人担任受托人，且依前述条款指定的继任者均无意或无力任职，我指定伯克希尔·哈撒韦公司董事会选定的自然人出任，此人须同意无偿任职。",
+  "ch": 2
+ },
+ {
+  "id": 8,
+  "en": "(E) I direct that no individual shall qualify as executor of this will unless such individual shall have first agreed in writing to serve as such executor for not more than the maximum applicable total compensation provided for in this Subdivision (E) or shall have waived any right to compensation. In the case of each of my children, Howard, Susan and Peter, the maximum applicable total compensation shall be One million Dollars ($1,000,000) per annum (with proration for any fractional year), and in the case of any other executor, the maximum applicable total compensation shall be Two hundred fifty thousand Dollars ($250,000) per annum (with proration for any fractional year).",
+  "zh": "(E) 任何人须先书面同意按不超过本款适用上限的总报酬担任执行人，或放弃一切报酬请求权，方有资格任职。我的子女霍华德、苏珊和彼得每人的报酬上限为每年 100 万美元，其他执行人每人每年 25 万美元。不足一年均按比例计算。",
+  "ch": 2
+ },
+ {
+  "id": 9,
+  "en": "(F) I direct that my executors and trustees, as the case may be, negotiate an hourly fee with the lawyers selected to represent them in the administration of my estate and any trust hereunder, that the fees not be based on the size of my estate or such trust and that such fees be billed and paid monthly for services currently performed.",
+  "zh": "(F) 执行人及受托人应分别与为其处理遗产和信托事务的律师协商按小时计费。费用不得按遗产或信托规模计算，应按当月实际提供的服务逐月开账并支付。",
+  "ch": 2
+ },
+ {
+  "id": 11,
+  "en": "(G) To the full extent that I can effectively do so, I relieve each individual or corporation serving in any fiduciary capacity under this will from any obligation in any jurisdiction (i) to furnish any bond or other security (including any bond in connection with advance payment of executors' commissions), (ii) to file any inventory or render any annual or other periodic accountings, (iii) to obtain the approval of any court before applying, distributing, selling or otherwise dealing with any property, or (iv) to serve any person under a disability with process in any proceeding if another person not under a disability is a party to such proceeding and has the same interest as the person under the disability.",
+  "zh": "(G) 在我能有效作出安排的最大范围内，免除依本遗嘱承担任何信义职责的个人或公司在任何司法辖区内的下列义务。其一，提供保证或其他担保，包括预支执行人佣金的担保。其二，提交财产清册或年度及其他定期账目。其三，在使用、分配、出售或以其他方式处理财产前取得法院批准。其四，若诉讼中已有利益相同且具完全行为能力的当事人，则无须向有行为能力障碍者送达诉讼文书。",
+  "ch": 2
+ },
+ {
+  "id": 12,
+  "en": "THIRD: My executors shall pay in due course my funeral expenses, my debts and the expenses of administering my estate.",
+  "zh": "执行人应适时支付我的丧葬费、债务和遗产管理费用。",
+  "ch": 3
+ },
+ {
+  "id": 13,
+  "en": "FOURTH: (A) My executors shall pay my estate taxes, together with any interest and penalties relative thereto, as if they were expenses of administering my estate and without apportionment against any legatee or other person; provided, however, that my executors shall exercise any right to recover any taxes from trusts for my benefit for which a marital deduction was or will be allowed. The term my estate taxes\" shall mean all estate, inheritance and succession taxes, and all generation-skipping transfer taxes imposed on any direct skip as defined in Section 2612(c) of the Internal Revenue Code, payable by reason of my death in respect of any property whether or not passing under this will (but not including any generation-skipping transfer taxes imposed on any direct skip resulting from a disclaimer, which I direct shall be apportioned against and paid by the beneficiaries of the disclaimed property).",
+  "zh": "(A) 执行人应将我的遗产相关税款及利息和罚款视同遗产管理费用支付，不向任何受遗赠人或其他人分摊。但对于以我为受益人且已获或将获婚姻扣除的信托，执行人须行使一切税款追偿权。“我的遗产相关税款”包括因我死亡而就任何财产应缴的遗产税、继承税、承继税，以及《国内税收法典》第 2612(c) 条所界定的直接跨代转移所产生的全部隔代转移税，无论财产是否依本遗嘱转移。但因放弃权利造成直接跨代转移的税款除外，该税由所放弃财产的受益人分摊并支付。",
+  "ch": 4
+ },
+ {
+  "id": 14,
+  "en": "(B) Any provision hereof to the contrary notwithstanding, I direct that my executors shall not sell or otherwise dispose of any shares of stock in Berkshire Hathaway Inc. that I shall own at the time of my death for purposes of paying my funeral expenses, my debts, the expenses of administering my estate, my estate taxes or any specific or general bequests or devises made by this will or any codicil hereto unless my executors shall determine, in the reasonable discretion of my executors, that there shall not be sufficient cash or other property readily convertible into cash available as part of my testamentary estate for such purposes.",
+  "zh": "(B) 即使本遗嘱另有相反规定，执行人也不得为支付丧葬费、债务、遗产管理费、遗产相关税款，或本遗嘱及其补充文件规定的特定或一般动产及不动产遗赠，而出售或以其他方式处置我去世时持有的伯克希尔·哈撒韦股票。只有执行人经合理判断，认定遗嘱处分范围内的现金或其他易变现财产不足以支付时，方可例外。",
+  "ch": 4
+ },
+ {
+  "id": 16,
+  "en": "FIFTH: (A) I bequeath the boat that I own that is located at the Iowa lake house to my daughter, SUSAN A. BUFFETT, if she shall survive me.",
+  "zh": "(A) 如女儿苏珊·A·巴菲特在我去世时仍健在，我将位于艾奥瓦州湖畔住宅的那艘船遗赠给她。",
+  "ch": 5
+ },
+ {
+  "id": 17,
+  "en": "(B) Except as provided in Subdivision (A) hereof, I bequeath my clothing, jewelry and personal effects to my wife, ASTRID MENKS BUFFETT, or if she shall not survive me, to my son, HOWARD G. BUFFETT, if he shall survive me. I request that my said wife or my said son, as the case may be, distribute any tangible personal property so bequeathed pursuant to the immediately preceding sentence among my children (including my said son) who shall survive me, subject to my said wife, if she shall survive me, reserving for herself a few items of such tangible personal property. If neither my said wife nor my said son shall survive me, I bequeath my clothing, jewelry and personal effects to such of my children as shall survive me, in shares as nearly equal in value as shall be practicable.",
+  "zh": "(B) 除 A 款外，我将衣物、珠宝和随身物品留给妻子阿斯特丽德·门克斯·巴菲特。如她未在我去世后生存，则留给届时健在的儿子霍华德。我请求上述妻子或儿子将这些有形动产分给我届时健在的子女，包括该儿子。妻子若健在，可自留几件。若妻子与该儿子均先于我去世，则将上述物品按价值尽可能平均地分给我届时健在的子女。",
+  "ch": 5
+ },
+ {
+  "id": 18,
+  "en": "(C) I direct that my daughter, SUSAN A. BUFFETT, or, if she shall for any reason not be able to carry out this responsibility, DEBRA BOSANEK, shall have sole authority to determine which of my files shall be considered my personal files. In general, I believe it desirable that all of my personal files be destroyed, except for those files needed for income tax purposes during such time as needed. For that reason, all of my personal files shall be promptly destroyed, except for such files as shall be necessary for income tax purposes or shall be specifically selected by my daughter or Debra Bosanek, as the case may be, for retention.",
+  "zh": "(C) 哪些档案属于私人档案，由女儿苏珊独自决定。若她因任何原因不能履职，则由德布拉·博萨内克决定。总体上，我希望除所得税所需档案在必要期间保留外，所有私人档案均予销毁。因此，除所得税所必需或由女儿或博萨内克特别选定保留的档案外，所有私人档案均应立即销毁。",
+  "ch": 5
+ },
+ {
+  "id": 19,
+  "en": "(D) Any of my tangible personal property not effectively disposed of by or pursuant to the foregoing provisions of this Article or otherwise pursuant to the express provisions of this will (including pursuant to Article SIXTH (B) hereof) shall be sold, distributed to and among my children and ERIN, HEATHER, CHELSEA and MEGAN MORSE, HOWARD WARREN BUFFETT, and MICHAEL and EMILY GREENBERG, or otherwise disposed of in the absolute discretion of such of my executors as shall be children of mine, and I bequeath such property accordingly.",
+  "zh": "(D) 凡未依本条前述规定或本遗嘱其他明文规定（包括第六条 B 款）有效处分的有形动产，由担任执行人的子女全权决定出售、分给我的子女及 Erin、Heather、Chelsea 和 Megan Morse、Howard Warren Buffett、Michael 和 Emily Greenberg，或另行处置。我据此作出遗赠。",
+  "ch": 5
+ },
+ {
+  "id": 20,
+  "en": "SIXTH: (A) I devise and bequeath to my son, HOWARD G. BUFFETT, if he shall survive me, all interests which I shall have in any real property held at the time of my death and used, or leased for use by others, by my said son for farming purposes, including the land, the buildings and other improvements thereon and all appurtenances thereto, together with all insurance policies with respect thereto. If the foregoing devise and bequest of property to my said son shall take effect, there shall be added to each of the bequests under Subdivision (A) of Article EIGHTH hereof to each of my other children, SUSAN A. BUFFETT and PETER A. BUFFETT, who shall survive me, an amount equal to the fair market value of such property as finally determined for Federal estate tax purposes in connection with the administration of my estate, and I bequeath each such amount accordingly.",
+  "zh": "(A) 若儿子霍华德在我去世时健在，我将届时持有且由他用于耕作或出租供他人耕作的不动产全部权益留给他，包括土地、建筑、其他改良设施、附属权益及相关保单。如该遗赠生效，则对届时健在的另外两名子女苏珊及彼得，在第八条 A 款各自遗赠之外，每人另加一笔等于该财产公允市值的款项，以管理遗产时为联邦遗产税最终核定的价值为准。我据此分别遗赠。",
+  "ch": 6
+ },
+ {
+  "id": 21,
+  "en": "(B) I devise and bequeath to my wife, ASTRID MENKS BUFFETT, if she shall survive me, all interests which I shall have at the time of my death in real property known as 5505 Farnam Street, Omaha, Nebraska, including the land, the buildings and other improvements thereon and all appurtenances thereto and all tangible personal property employed in the residential use and maintenance thereof, together with all insurance policies with respect thereto.",
+  "zh": "(B) 如妻子阿斯特丽德·门克斯·巴菲特在我去世时健在，我将届时拥有的内布拉斯加州奥马哈市法纳姆街 5505 号房产全部权益留给她，包括土地、建筑、其他改良设施、附属权益、用于居住及维护的一切有形动产和相关保单。",
+  "ch": 6
+ },
+ {
+  "id": 22,
+  "en": "(C) I devise and bequeath to such of my children as shall survive me, in equal shares as tenants-in-common if more than one of my children shall survive me, or all to the survivor of them if only one of my children shall survive me, all of my rights to and interests in the approximately eleven acres of real property that I own as of the date hereof located on 96th Street, north of Dodge Road, in Omaha, Nebraska, including the land, the buildings and other improvements thereon and all appurtenances thereto, together with all insurance policies with respect thereto.",
+  "zh": "(C) 我将立遗嘱之日在内布拉斯加州奥马哈市道奇路以北第 96 街约 11 英亩不动产的全部权利和权益留给我去世时健在的子女，包括土地、建筑、其他改良设施、附属权益及相关保单。多人健在则按份均等共有，仅一人健在则由其全部取得。",
+  "ch": 6
+ },
+ {
+  "id": 24,
+  "en": "SEVENTH: (A) I bequeath the sum of One hundred thousand Dollars ($100,000) to each employee of Berkshire Hathaway Inc. at the time of my death who is then employed to perform work historically performed at the fourteenth floor headquarters of Berkshire; provided, however, in order to be eligible for any such bequest, such employee must have been employed by Berkshire Hathaway for at least six months immediately prior to the date of my death and shall be employed to work at least a three-day work week immediately prior to my death. All bequests pursuant to the terms of this Subdivision (A) shall be in addition to and shall not offset any bequests or other provisions for any such individual under any other provisions of my will.",
+  "zh": "(A) 我去世时，伯克希尔·哈撒韦公司每位受雇从事历来由十四楼总部承担之工作的员工，各获遗赠 10 万美元。须在我去世前已连续任职至少六个月，且临去世前受雇每周工作至少三天。本款遗赠在本遗嘱其他条款给予该员工的遗赠或安排之外另行给付，不作抵扣。",
+  "ch": 7
+ },
+ {
+  "id": 25,
+  "en": "(B) I bequeath to ALLEN M. GREENBERG, if he shall survive me, the sum of Two million Dollars ($2,000,000).",
+  "zh": "(B) 若 ALLEN M. GREENBERG 在我去世时仍健在，我将 200 万美元遗赠给他。",
+  "ch": 7
+ },
+ {
+  "id": 26,
+  "en": "(C) I hereby forgive and cancel all the interest and principal that shall remain outstanding as of the date of my death in respect of the indebtedness owed to me by SHARON OSBERG and that shall have been secured by a mortgage granted to me with respect to the real property purchased by her in 2016. I direct my executors to take all actions necessary to release said mortgage.",
+  "zh": "(C) 我免除 Sharon Osberg 在我去世时尚欠我的、以她 2016 年购入的不动产向我设定抵押担保的全部债务本金及利息。执行人应采取一切必要措施解除该抵押。",
+  "ch": 7
+ },
+ {
+  "id": 27,
+  "en": "(D) I bequeath to DEBRA BOSANEK, if she shall survive me, the sum of Three million Dollars ($3,000,000).",
+  "zh": "(D) 若 DEBRA BOSANEK 在我去世时仍健在，我将 300 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 28,
+  "en": "(E) I bequeath to MARK MILLARD, if he shall survive me, the sum of One million Dollars ($1,000,000).",
+  "zh": "(E) 若 MARK MILLARD 在我去世时仍健在，我将 100 万美元遗赠给他。",
+  "ch": 7
+ },
+ {
+  "id": 29,
+  "en": "(F) I bequeath to MARC HAMBURG, if he shall survive me, the sum of Two million Dollars ($2,000,000).",
+  "zh": "(F) 若 MARC HAMBURG 在我去世时仍健在，我将 200 万美元遗赠给他。",
+  "ch": 7
+ },
+ {
+  "id": 30,
+  "en": "(G) I bequeath to DEBRA RAY, if she shall survive me, the sum of One hundred Fifty thousand Dollars ($150,000).",
+  "zh": "(G) 若 DEBRA RAY 在我去世时仍健在，我将 15 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 31,
+  "en": "(H) I bequeath to DEVON SPURGEON, if she shall survive me, the sum of Two hundred Fifty thousand Dollars ($250,000).",
+  "zh": "(H) 若 DEVON SPURGEON 在我去世时仍健在，我将 25 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 32,
+  "en": "(I) I bequeath to CATHY BARON-TAMRAZ, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(I) 若 CATHY BARON-TAMRAZ 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 33,
+  "en": "(J) I bequeath to CARRIE SOVA, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(J) 若 CARRIE SOVA 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 34,
+  "en": "(K) I bequeath to my neighbor, NANCY JOHNSON, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(K) 若我的邻居 Nancy Johnson 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 35,
+  "en": "(L) I bequeath to DONNA SHEEHAN, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(L) 若 DONNA SHEEHAN 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 36,
+  "en": "(M) I bequeath to LACY O'TOOLE, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(M) 若 LACY O'TOOLE 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 37,
+  "en": "(N) I bequeath to LISA CLARKE, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(N) 若 LISA CLARKE 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 38,
+  "en": "(O) I bequeath to LISA M. GOTSDINER, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(O) 若 LISA M. GOTSDINER 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 39,
+  "en": "(P) I bequeath to ALISON FREIFELD COWAN, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(P) 若 ALISON FREIFELD COWAN 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 40,
+  "en": "(Q) I bequeath to MICHELLE STREIF, if she shall survive me, the sum of One hundred thousand Dollars ($100,000).",
+  "zh": "(Q) 若 MICHELLE STREIF 在我去世时仍健在，我将 10 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 41,
+  "en": "(R) I bequeath to JILL POOLE, if she shall survive me, the sum of One million Dollars ($1,000,000).",
+  "zh": "(R) 若 JILL POOLE 在我去世时仍健在，我将 100 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 42,
+  "en": "(S) I bequeath to CHAD VOKOUN, if he shall survive me, the sum of Two hundred fifty thousand Dollars ($250,000).",
+  "zh": "(S) 若 CHAD VOKOUN 在我去世时仍健在，我将 25 万美元遗赠给他。",
+  "ch": 7
+ },
+ {
+  "id": 43,
+  "en": "(T) I bequeath to ASHLEY WYSONG, if she shall survive me, the sum of Two hundred fifty thousand Dollars ($250,000).",
+  "zh": "(T) 若 ASHLEY WYSONG 在我去世时仍健在，我将 25 万美元遗赠给她。",
+  "ch": 7
+ },
+ {
+  "id": 44,
+  "en": "(U) I have made no provisions in the above bequests for my close friend, CAROL J. LOOMIS, because she is approximately my age and any bequest received by her is only likely to be added to her estate and pass to her heirs.",
+  "zh": "(U) 上述遗赠没有为挚友卡萝尔·J·卢米斯安排款项，因为她与我年龄相近，任何遗赠很可能只会并入她的遗产，转给她的继承人。",
+  "ch": 7
+ },
+ {
+  "id": 45,
+  "en": "(V) I bequeath all my copyrights, both statutory and common law, to CAROL J. LOOMIS, or, if she shall not survive me, to the SUSAN THOMPSON BUFFETT FOUNDATION, a nonprofit organization organized under the laws of the State of Nebraska. Some of my statutory copyrights were originally issued to Berkshire Hathaway Inc.",
+  "zh": "(V) 我将全部成文法及普通法上的著作权遗赠给卡萝尔·J·卢米斯。如她未在我去世后生存，则留给依内布拉斯加州法律设立的非营利机构苏珊·汤普森·巴菲特基金会。我的部分法定著作权最初授予伯克希尔·哈撒韦公司。",
+  "ch": 7
+ },
+ {
+  "id": 46,
+  "en": "(W) I bequeath the sum of Twenty-five million Dollars ($25,000,000) to THE JAIN FOUNDATION INC., Seattle, Washington, a nonprofit organization established by my friend, Ajit Jain, if it shall then be in existence as a charitable organization.",
+  "zh": "(W) 若届时仍作为慈善组织存续，我将 2,500 万美元遗赠给朋友阿吉特·贾因在华盛顿州西雅图设立的非营利机构贾因基金会（The Jain Foundation Inc.）。",
+  "ch": 7
+ },
+ {
+  "id": 47,
+  "en": "EIGHTH: (A) I bequeath to each of my children, HOWARD G. BUFFETT, SUSAN A. BUFFETT and PETER A. BUFFETT, who shall survive me, the sum of Twenty Million Dollars ($20,000,000).",
+  "zh": "(A) 我的三名子女霍华德、苏珊和彼得，凡在我去世时健在者，每人获遗赠 2,000 万美元。",
+  "ch": 8
+ },
+ {
+  "id": 48,
+  "en": "(B) I bequeath the sum of Five hundred thousand Dollars ($500,000) to each of the following persons who shall survive me: ERIN, HEATHER, CHELSEA and MEGAN MORSE, HOWARD WARREN BUFFETT, MICHAEL and EMILY GREENBERG, and ERICA and NICOLE BUFFETT.",
+  "zh": "(B) 下列人士凡在我去世时健在者，每人获遗赠 50 万美元。名单为 Erin、Heather、Chelsea 和 Megan Morse，Howard Warren Buffett，Michael 和 Emily Greenberg，以及 Erica 和 Nicole Buffett。",
+  "ch": 8
+ },
+ {
+  "id": 49,
+  "en": "(C) I bequeath to each of my children, HOWARD G. BUFFETT, SUSAN A. BUFFETT and PETER A. BUFFETT, who shall survive me, in equal shares, all my interests in Uniway Partners. I recommend that my children continue to hold these interests for the balance of their lifetimes.",
+  "zh": "(C) 我将我在 Uniway Partners 的全部权益均分给我去世时健在的子女霍华德、苏珊及彼得。我建议他们终身持有这些权益。",
+  "ch": 8
+ },
+ {
+  "id": 50,
+  "en": "(D) I will likely own at the date of my death certain Netjets fractional-ownership interests. I direct my executors to continue to pay the costs for these interests until the earlier to occur of (1) the expiration of the contracts in force at the time of my death or (2) such time, as determined by my executors, at or shortly before the closing of my estate. During the period of such ownership, my children should use the planes in any manner agreed to by them. At such time as my estate shall cease to pay the costs attributable to any such interest, such fractional interests shall be sold and the proceeds divided among my children who shall then be living in equal shares.",
+  "zh": "(D) 我去世时很可能持有若干 NetJets 飞机的部分所有权。执行人应继续支付相关费用，直至以下两者中较早者，即我去世时有效的合同到期，或执行人确定的遗产结清之时或稍前。在持有期间，子女可按共同商定的方式使用飞机。遗产停止支付某项权益费用时，应出售该项权益，所得由届时健在的子女均分。",
+  "ch": 8
+ },
+ {
+  "id": 52,
+  "en": "NINTH: (A) If my wife, ASTRID MENKS BUFFETT, shall survive me, I direct that the sum of One hundred million Dollars ($100,000,000) shall be dealt with as provided in Subdivision (B) of this Article, and I bequeath such amount accordingly.",
+  "zh": "(A) 如妻子阿斯特丽德·门克斯·巴菲特在我去世时健在，我指定将 1 亿美元按本条 B 款处理，并据此遗赠。",
+  "ch": 9
+ },
+ {
+  "id": 53,
+  "en": "(B) Whenever at any time any property shall be required to be dealt with as provided in this Subdivision, my trustee shall hold such property as the principal of a separate trust (the \"Marital Trust\") for the primary benefit of my wife, ASTRID MENKS BUFFETT. My trustee shall invest and reinvest the principal of the Marital Trust and, from the date of my death, pay the net income therefrom, quarter-annually or at such more frequent intervals as my trustee shall deem appropriate, to my wife during her life. If the net income of the Marital Trust in any year shall not equal or exceed two percent (2%) of the fair market value of such trust as of the first day of such year (for purposes of this Subdivision, the \"Unitrust Amount\"), my trustee shall also pay to my wife the amount equal to the excess of the Unitrust Amount over such net income; provided, however, that in the case of any partial year, the Unitrust Amount shall be prorated on a daily basis to take into account the length of such year. My trustee shall also pay to my wife at any time or times so much, if any, of the principal of the Marital Trust as my trustee shall, in his absolute discretion, deem to be necessary or advisable for her maintenance, support, comfort or any other purpose in her best interests. On the death of my wife, my trustee shall (subject to any right of the executors of my wife's will to recover taxes) deal with the then principal of the Marital Trust as my wife shall, by her will duly admitted to probate and not otherwise, direct and appoint; provided, however, that the power of appointment hereby granted to my wife shall not be exercisable in favor of herself, her estate, her creditors or the creditors of her estate. No will of my wife shall be effective to exercise such power unless it shall specifically refer to such power and express the intent to exercise it. To the extent, if any, that such principal shall not be effectively appointed by the will of my wife, my trustee shall distribute such principal to the SUSAN THOMPSON BUFFETT FOUNDATION, or if it shall not then be in existence as a charitable organization, to such charitable organization or charitable organizations, and in such shares, as my trustee shall determine in his absolute discretion.",
+  "zh": "(B) 凡须按本款处理的财产，受托人应将其作为独立信托（“配偶信托”）的本金，以妻子阿斯特丽德·门克斯·巴菲特为主要受益人。受托人应投资及再投资本金，自我去世之日起，在妻子有生之年按季或按受托人认为适当的更短间隔向她支付全部净收益。若任何年度净收益低于该年首日信托公允市值的 2%（本款称“定率给付额”），须另付差额。不足一年按日折算。受托人还应随时依其全权判断，为妻子的生活、供养、舒适或其他最符合她利益的目的，按必要或适宜程度向她支付本金（如有需要）。妻子去世后，在保留其遗嘱执行人税款追偿权的前提下，受托人应仅按她经正式认证的遗嘱中的指定处理届时本金。她不得指定自己、自己的遗产、自己的债权人或遗产债权人受益。其遗嘱须明确提及本指定权并表明行使意愿，方才有效。未被有效指定的本金分给苏珊·汤普森·巴菲特基金会。如该基金会届时不再作为慈善组织存续，则由受托人全权决定接受分配的一家或多家慈善组织及各自份额。",
+  "ch": 9
+ },
+ {
+  "id": 55,
+  "en": "(C) I would recommend (but not direct) that the Marital Trust be invested approximately 90% in one or more low-cost S&P 500 index funds, with the balance of approximately 10% invested in short-term U.S. government securities with maturities of not more than two (2) years.",
+  "zh": "(C) 我建议（但不作指令）将配偶信托约 90% 投入一只或多只低成本标普 500 指数基金，其余约 10% 投入期限不超过两年的美国短期政府证券。",
+  "ch": 9
+ },
+ {
+  "id": 56,
+  "en": "TENTH: (A) If any or more of DEBRA BOSANEK, DEBRA RAY, SHARON OSBERG, CAROL J. LOOMIS, DEVON SPURGEON, REBECCA QUICK, my three children, HOWARD G. BUFFETT, SUSAN A. BUFFETT and PETER A. BUFFETT, and ERIN, HEATHER, CHELSEA and MEGAN MORSE, HOWARD WARREN BUFFETT, MICHAEL and EMILY GREENBERG, and ERICA AND NICOLE BUFFETT and ASHLEY, HANNAH, BRIER and AVA BRADDOCK, and EMMA, ALAINA and GARRETT MORGAN, and ROBIN and LAUREN ZILLMER, and THOMAS BUFFETT shall survive me, I bequeath the sum of Twenty million Dollars ($20,000,000) to my trustee as the principal of a separate trust for the benefit of such of DEBRA BOSANEK, DEBRA RAY, SHARON OSBERG, CAROL J. LOOMIS, DEVON SPURGEON, REBECCA QUICK, my three children, HOWARD G. BUFFETT, SUSAN A. BUFFETT and PETER A. BUFFETT, and ERIN, HEATHER, CHELSEA and MEGAN MORSE, HOWARD WARREN BUFFETT, and MICHAEL and EMILY GREENBERG, and ERICA AND NICOLE BUFFETT and ASHLEY, HANNAH, BRIER and AVA BRADDOCK, and EMMA, ALAINA AND GARRETT MORGAN, and ROBIN and LAUREN ZILLMER, and THOMAS BUFFETT as shall be living from time to time during the continuance of such trust (all of whom are herein referred to, with respect to such trust, collectively as the Beneficiaries, and individually as a Beneficiary). My trustee shall invest and reinvest the principal of such trust and shall add the net income therefrom to the principal thereof. On the first to occur of (i) twenty-five (25) years from the date of my death, and (ii) the death of the last to die of the Beneficiaries, such trust shall terminate and my trustee shall distribute the then principal of such trust to the SUSAN THOMPSON BUFFETT FOUNDATION, or if it shall not then be in existence as a charitable organization, to such charitable organization or charitable organizations, and in such shares, as my trustee shall determine in his absolute discretion.",
+  "zh": "(A) 如下列任何一人在我去世时健在，我将 2,000 万美元遗赠给受托人，作为独立信托的本金。名单包括 Debra Bosanek、Debra Ray、Sharon Osberg、Carol J. Loomis、Devon Spurgeon、Rebecca Quick，我的三名子女霍华德、苏珊、彼得，Erin、Heather、Chelsea 和 Megan Morse，Howard Warren Buffett，Michael 和 Emily Greenberg，Erica 和 Nicole Buffett，Ashley、Hannah、Brier 和 Ava Braddock，Emma、Alaina 和 Garrett Morgan，Robin 和 Lauren Zillmer，以及 Thomas Buffett。信托为上述人员在其存续期间各时点仍健在者的利益设立，合称或单称“受益人”。受托人须投资及再投资本金，将净收益并入本金。自我去世满 25 年或最后一名受益人去世，两者以较早者为准，届时信托终止，本金分给苏珊·汤普森·巴菲特基金会。若该基金会届时不再作为慈善组织存续，则由受托人全权决定受赠的一家或多家慈善组织及其份额。",
+  "ch": 10
+ },
+ {
+  "id": 58,
+  "en": "(B) During the continuance of the trust created under Subdivision (A) of this Article, I authorize my trustee to pay to any Beneficiary (or to a provider of medical care to any Beneficiary) so much of the principal of such trust as my trustee shall, from time to time and in his absolute discretion, deem necessary or advisable to provide for any emergency medical expenses of such Beneficiary. For purposes of this Subdivision, the term emergency medical expenses shall mean any extraordinary expenses of any accident or illness affecting a Beneficiary that such Beneficiary cannot meet without substantial impairment of his or her capital assets. While the primary purpose of such trust shall be to provide for emergency medical expenses of one or more of the Beneficiaries, I also intend the principal of such trust to be available for distribution to the extent my trustee, in his absolute discretion, deems it advisable to provide for the support and maintenance of a Beneficiary in the event such Beneficiary shall, in the judgment of my trustee, undergo a personal financial disaster.",
+  "zh": "(B) 在 A 款信托存续期间，我授权受托人随时全权酌定，从本金中向任何受益人或其医疗服务提供者支付必要或适宜的紧急医疗费。这里指受益人因事故或疾病产生、若不严重损耗自身资本资产便无法负担的非常开支。信托首要目的虽是支付一名或多名受益人的紧急医疗费，但若受托人判断某受益人遭遇个人财务灾难，我也希望受托人可全权酌情动用本金维持其生活。",
+  "ch": 10
+ },
+ {
+  "id": 59,
+  "en": "Accordingly, I authorize my trustee to make monthly payments from the principal of such trust to any Beneficiary who has, in the judgment of my trustee, undergone a personal financial disaster in such amounts as my trustee shall, at any time or from time to time, in his absolute discretion deem justified under all the circumstances to provide for the support and maintenance of such Beneficiary for as long as my trustee deems necessary for that purpose. For purposes of this Subdivision, the term personal financial disaster is intended to include, but not be limited to, situations in which a Beneficiary's capital is, in the judgment of my trustee, substantially depleted or wiped out by reason of fraud, undue influence, extraordinarily bad investments, unanticipated major tort liabilities, necessity to meet improvident commitments or guarantees or any other severe financial reverse.",
+  "zh": "因此，对受托人判断遭遇个人财务灾难的任何受益人，我授权受托人从本金按月给付。金额由受托人随时综合情形全权酌定，以维持其生活，持续至受托人认为无此必要为止。个人财务灾难包括但不限于受托人判断其资本因欺诈、不当影响、极差的投资、意外重大侵权责任、不得不履行欠考虑的承诺或担保，或其他严重财务挫折而大幅耗损或全部丧失。",
+  "ch": 10
+ },
+ {
+  "id": 60,
+  "en": "(C) I would recommend (but not direct) that the trust established under this Article be invested approximately 90% in one or more low-cost S&P 500 index funds, with the balance of approximately 10% invested in short-term U.S. government securities with maturities of not more than two (2) years.",
+  "zh": "(C) 我建议（但不作指令）将本条信托约 90% 投入一只或多只低成本标普 500 指数基金，其余约 10% 投入期限不超过两年的美国短期政府证券。",
+  "ch": 10
+ },
+ {
+  "id": 61,
+  "en": "ELEVENTH: Whenever, under any of the foregoing provisions of this will or the provisions of this Article, my executors or my trustee would be authorized or required to distribute any amount, whether of income or of principal, to a person who shall be a grandchild or more remote descendant of mine and who at the time shall not have attained the age of 25 years, I authorize my executors or my trustee, as the case may be, in their absolute discretion and notwithstanding such provisions, to retain (or, in the case of my executors, to transfer to my trustee appointed pursuant to Subdivision (C) of Article SECOND hereof to retain) all or any part of such amount as a separate fund in trust for the primary benefit of such person. My trustee shall invest and reinvest any fund so retained and pay to such person so much of the income and, if income is not sufficient, of the principal of such fund as my trustee shall, from time to time and in my trustee's absolute discretion, deem appropriate for the support and education of such person. Any income not so paid shall be added to principal. Such trust shall terminate on the earliest to occur of (a) the attainment by such person of the age of 25 years, (b) the death of such person and (c) the 21st anniversary of the death of the last to die of my descendants who shall be living on my death and ASTRID MENKS BUFFETT. On the termination of such trust, the then principal thereof shall be distributed to such person or, if such trust shall have terminated on his death, to his estate.",
+  "zh": "依前述各条或本条，如执行人或受托人有权或须向届时未满 25 岁的孙辈或更远后代分配收益或本金，我授权他们不受该等规定限制，全权决定留存全部或部分款项，单设信托，主要为该人利益而持有。执行人可将款项转交第二条 C 款指定的受托人留存。受托人须投资及再投资该基金，并随时全权酌定支付适当收益供其生活和教育，收益不足可动用本金。未支付的收益并入本金。信托在以下最早发生的事件时终止，即该人年满 25 岁、该人去世，或我去世时健在的后代及阿斯特丽德·门克斯·巴菲特之中最后一人去世满 21 年。终止时本金分给该人，如因其去世而终止，则归入其遗产。",
+  "ch": 11
+ },
+ {
+  "id": 63,
+  "en": "TWELFTH: (A) All the property which I shall own at the time of my death or which shall be subject to disposition under my will, except so much thereof as shall be effectively disposed of by or pursuant to the provisions of the foregoing Articles hereof, is hereinafter referred to as my Residuary Estate; provided, however, that my Residuary Estate shall not include any property which shall be subject to disposition under my will solely by reason of my having a power of appointment with respect thereto, and this will shall not exercise any power of appointment that I may have.",
+  "zh": "(A) 我去世时拥有或可由本遗嘱处分的全部财产，扣除依前述各条有效处分的部分，以下称“剩余遗产”。仅因我享有指定权而可依遗嘱处分的财产不在此列。本遗嘱不行使我可能拥有的任何指定权。",
+  "ch": 12
+ },
+ {
+  "id": 64,
+  "en": "(B) Until the termination of my estate, my executors shall retain all shares of Berkshire Hathaway Inc. common stock (\"Berkshire Shares\") that I shall have held at the time of my death, provided, however, my executors may (a) distribute Berkshire Shares to such charitable organization or charitable organizations, and on such terms and conditions, as they determine in their absolute discretion, for purposes of allowing any such organization to fund grants and other charitable projects reasonably expected to be funded within twelve months of the date of such distribution, and (b) sell Berkshire Shares if they determine it shall be necessary as a last resort to fund the foregoing provisions of this will or to pay costs of administrating my estate.",
+  "zh": "(B) 在遗产管理终结前，执行人须保留我去世时持有的全部伯克希尔·哈撒韦普通股（“伯克希尔股份”）。但可全权决定向一家或多家慈善组织分配股份及其条件，以资助合理预计在分配日起十二个月内需要拨款的赠款和其他慈善项目。若执行人认定为履行前述遗嘱条款或支付遗产管理费用确有必要，也可将出售股份作为最后手段。",
+  "ch": 12
+ },
+ {
+  "id": 65,
+  "en": "(C) Following the determination by my executors in their absolute discretion that it is necessary or advisable to terminate my estate, my executors shall distribute the assets of my Residuary Estate as follows:",
+  "zh": "(C) 执行人全权认定有必要或适宜结束遗产管理后，应按下列方式分配剩余遗产。",
+  "ch": 12
+ },
+ {
+  "id": 66,
+  "en": "(1) All Berkshire Shares and the sum of Ten million Dollars ($10,000,000) shall be distributed to the BUFFETT FAMILY FOUNDATION, to be established by my executors pursuant to the terms and conditions set forth in Subdivision (D) of this Article TWELFTH, and I bequeath and devise it accordingly.",
+  "zh": "(1) 全部伯克希尔股份及 1,000 万美元应分给执行人按本条 D 款条件设立的巴菲特家族基金会。我据此遗赠上述财产。",
+  "ch": 12
+ },
+ {
+  "id": 67,
+  "en": "(2) The balance of my Residuary Estate shall be distributed to the SUSAN THOMPSON BUFFETT FOUNDATION, or if it shall not be in existence as a charitable organization, to such charitable organization or charitable organizations, and in such shares, as my executors shall determine in their absolute discretion. With respect to such property which passes to the Susan Thompson Buffett Foundation under this Article, I request that the governing body of such Foundation make annual distributions for charitable purposes which will exhaust such fund over a reasonable period of time (such as not longer than 12 years), rather than holding such fund or any part thereof as a long-term endowment.",
+  "zh": "(2) 其余剩余遗产应分给苏珊·汤普森·巴菲特基金会。若其不再作为慈善组织存续，则由执行人全权决定接受分配的一家或多家慈善组织及份额。对依本条转入该基金会的财产，我请求其管理机构逐年拨款用于慈善，在合理期限内（例如不超过 12 年）用完这笔资金，避免将其全部或部分作为长期捐赠基金持有。",
+  "ch": 12
+ },
+ {
+  "id": 68,
+  "en": "(D) Following my death, my executors shall establish a charitable trust or charitable corporation under the laws of such state as they shall select to be known as the Buffett Family Foundation (the \"Foundation\"). I direct that the governing documents under which the Foundation shall be established include the following provisions:",
+  "zh": "(D) 我去世后，执行人须依其选定州的法律设立慈善信托或慈善法人，称为巴菲特家族基金会（下称“基金会”）。设立基金会的治理文件须包含下列规定。",
+  "ch": 12
+ },
+ {
+  "id": 69,
+  "en": "(1) The Foundation shall be organized and operated exclusively for religious, charitable, scientific, literary or educational purposes within the meaning of Section 501(c)(3) of the Internal Revenue Code and the Treasury Regulations promulgated thereunder, and shall not carry on any activities not permitted to be carried on by an organization exempt from Federal income tax under Section 501(c)(3) of the Internal Revenue Code. No part of the principal or income shall inure to the benefit of any trustee, board member or any other private individual, and none of the trustee, any board member or any other private individual shall be entitled to share in the distribution of any assets of the Foundation upon the termination, liquidation or dissolution of the Foundation.",
+  "zh": "(1) 基金会须专为《国内税收法典》第 501(c)(3) 条及相关财政部条例所指的宗教、慈善、科学、文学或教育目的设立和运营，不得从事该条下联邦所得税豁免组织不得从事的活动。本金或收益的任何部分均不得使受托人、董事或其他私人获利。基金会终止、清算或解散时，上述任何人均无权分得任何资产。",
+  "ch": 12
+ },
+ {
+  "id": 70,
+  "en": "(2) The trustees or Board of the Foundation shall distribute assets from time to time to such charitable organization or charitable organizations, and on such terms and conditions, as they determine in their absolute discretion. I wish to leave all such decisions to the trustees (or Board) in their absolute discretion, although it would be my general preference for all of the assets to be distributed and the Foundation wound up within 20 years of my death. If organized as a charitable trust, the Foundation shall in all events terminate prior to the expiration of the rule against perpetuities set forth in Nebraska Revised Statues 76-2002, and my children who shall survive me shall be the measuring lives for that purpose. I have complete confidence in my trustees or the Board of the Foundation and I wish to entrust to them all decisions with respect to the distribution of all assets of the Foundation.",
+  "zh": "(2) 受托人或董事会须不时向一家或多家慈善组织分配资产，受赠方和条件由其全权决定。虽然我总体希望在我去世后 20 年内分完全部资产并结束基金会运作，但我愿将所有上述决定完全交给受托人或董事会。若采用慈善信托形式，无论如何须在内布拉斯加州修订法规第 76-2002 条的禁止永久存续规则所定期限届满前终止，以我去世时健在的子女为计算期限的参照人。我完全信任受托人或董事会，愿将基金会全部资产分配事宜交由他们决定。",
+  "ch": 12
+ },
+ {
+  "id": 71,
+  "en": "(3) The initial trustees or members of the Board of the Foundation shall be my three executors. The trustees or Board members of the Foundation shall at all times maintain in effect, by instrument signed and acknowledged, a designation of at least three individuals to serve as successor trustees or Board members (and the order of succession), in the event one or more of them shall cease to serve and any such individual so designated as a successor trustee or Board member shall succeed to office hereunder. Any designation of any individual to serve as a successor trustee or Board member may be revoked by the trustees or Board prior to the time such individual shall take office. I suggest that such of ALLEN M. GREENBERG, TED WESCHLER, and REBECCA QUICK, who shall not already be in office, be designated to succeed the first three individuals who shall cease to serve, but make no suggestion as to the order for selection among these three. If at any time there shall not be an individual in office as trustee or as a Board member and no person who shall have been named as a successor shall be eligible to serve, three individual trustees or Board members shall be appointed by the Board of Berkshire Hathaway Inc. Any individual appointed as a trustee or Board member shall not take office until such person shall have agreed to serve without compensation.",
+  "zh": "(3) 基金会最初的受托人或董事由我的三名执行人担任。受托人或董事须始终以签署并正式确认的文件指定至少三名继任人及次序。一人或多人离任时，指定者依次就任。受托人或董事会可在被指定者就职前撤销指定。我建议从尚未任职的艾伦·M·格林伯格、泰德·韦施勒和丽贝卡·奎克中指定人选，接替最先离任的三人，对顺序不作建议。若无人任职且无合格的指定继任人，则由伯克希尔·哈撒韦董事会任命三名自然人为受托人或董事。任何获任命者须先同意无偿服务方可就任。",
+  "ch": 12
+ },
+ {
+  "id": 73,
+  "en": "(4) The trustees or Board members shall exercise the authority to vote Berkshire Shares by majority decision, but shall exercise all other authority by unanimous decision.",
+  "zh": "(4) 受托人或董事对伯克希尔股份行使表决权时，由多数决定。行使其他一切职权则须一致同意。",
+  "ch": 12
+ },
+ {
+  "id": 74,
+  "en": "(5) Any determination or any exercise or nonexercise of any power or election by the trustees or Board of the Foundation shall be conclusive and binding on all persons having or claiming any interest in the Foundation. No trustee or Board member of the Foundation shall be personally liable for any act or omission other than as a result of willful misconduct proven by clear and convincing evidence.",
+  "zh": "(5) 受托人或董事会所作任何决定，以及行使或不行使任何权力或选择权，均为终局决定，对在基金会享有或声称享有权益的所有人有约束力。除有清晰且令人信服的证据证明系故意不当行为所致外，受托人或董事均不因作为或不作为承担个人责任。",
+  "ch": 12
+ },
+ {
+  "id": 75,
+  "en": "(6) To the maximum extent permitted by law, each individual who shall at any time serve as a trustee or Board member of the Foundation shall be indemnified and held harmless against any threatened, pending or completed action, claim, demand, suit or proceeding, whether civil, criminal, administrative or investigative, to which such individual is made a party, or threatened to be made a party, by reason of that fact that such individual is or was serving as a trustee or Board member other than with respect to any act or omission that is a result of willful misconduct proven by clear and convincing evidence. Such indemnification shall include expenses (which may be advanced), including attorneys' fees and disbursements, judgments, fines and amounts paid in settlement.",
+  "zh": "(6) 在法律允许的最大范围内，任何曾任基金会受托人或董事者，因任职或曾任职而成为或可能成为任何受到威胁、进行中或已结束的民事、刑事、行政或调查性质的行动、索赔、要求、诉讼或程序的当事人，应获补偿并免受损害。有清晰且令人信服的证据证明系故意不当行为所致的作为或不作为除外。补偿包括可预付的费用（含律师费及垫款）、判决款、罚金及和解款。",
+  "ch": 12
+ },
+ {
+  "id": 76,
+  "en": "(7) To the maximum extent legally possible, each individual serving as trustee or on the Board of the Foundation would be released from any obligation, in any jurisdiction, (i) to furnish any bond or other security and (ii) to file any inventory or to render any annual or other periodic accountings.",
+  "zh": "(7) 在法律允许的最大范围内，受托人或董事应免于在任何司法辖区提供保证或其他担保，以及提交财产清册、年度账目或其他定期账目。",
+  "ch": 12
+ },
+ {
+  "id": 77,
+  "en": "(8) The Foundation would be specifically authorized to retain, as long as the trustees or Board shall, in their absolute discretion, deem it advisable to do so, the Berkshire Shares received, regardless of any lack of diversification of the investments, and no trustee or Board member shall under any circumstances be liable or accountable for any loss that may result from such retention.",
+  "zh": "(8) 只要受托人或董事会全权判断适宜，基金会即获特别授权继续持有收到的伯克希尔股份，无须考虑投资是否足够分散。任何受托人或董事在任何情况下均不对由此可能产生的损失承担赔偿或其他责任。",
+  "ch": 12
+ },
+ {
+  "id": 78,
+  "en": "(9) The Foundation would be encouraged:",
+  "zh": "(9) 鼓励基金会采取以下行动。",
+  "ch": 12
+ },
+ {
+  "id": 79,
+  "en": "(a) to hold as many Class A Berkshire Shares as long as possible before converting them into Class B Berkshire Shares; and",
+  "zh": "(a) 在转换为伯克希尔 B 类股之前，尽可能长期地持有尽可能多的 A 类股。",
+  "ch": 12
+ },
+ {
+  "id": 80,
+  "en": "(b) so long as the Berkshire Shares held by the Foundation have meaningful voting power, to request two seats on the Board of Directors of Berkshire, with one of those Directors being appointed to the governance committee (or its equivalent in existence from time to time), for purposes of supporting the principles established by me.",
+  "zh": "(b) 只要基金会持有的伯克希尔股份仍有实质表决权，就应争取伯克希尔董事会的两个席位，其中一名董事进入治理委员会或届时的同等机构，以支持我确立的原则。",
+  "ch": 12
+ },
+ {
+  "id": 81,
+  "en": "THIRTEENTH: (A) In addition to, and without in any way limiting, any powers or authority which my executors and my trustee would have in the absence of this Article, I authorize my executors and my trustee, as the case may be, in respect of my estate and any trust held under this will, from time to time and in their absolute discretion:",
+  "zh": "(A) 在执行人及受托人即使没有本条也享有的职权之外，且不限制这些职权，我授权他们就遗产及本遗嘱项下信托随时全权酌情行使以下权力。",
+  "ch": 13
+ },
+ {
+  "id": 82,
+  "en": "(1) without regard for any law prescribing or limiting the investment powers of fiduciaries, to retain any property of any kind and to invest in any property of any kind (including securities issued by any corporation, or any affiliate of any corporation, serving in a fiduciary capacity hereunder);",
+  "zh": "(1) 无须顾及规定或限制受信人投资权限的法律，可保留或投资任何种类的财产，包括由在本遗嘱下承担信义职责的公司或其关联企业发行的证券。",
+  "ch": 13
+ },
+ {
+  "id": 83,
+  "en": "(2) to sell, at public or private sale and for cash or on credit, with or without security, or to exchange, or to grant options upon, any property on any terms;",
+  "zh": "(2) 可按任何条件公开或私下出售任何财产，收取现金或赊售，可有担保或无担保，亦可交换财产或授予关于财产的选择权。",
+  "ch": 13
+ },
+ {
+  "id": 84,
+  "en": "(3) to lease any property for any term, without regard for any limitation imposed by law or for the probable duration of the administration of my estate or of any trust held hereunder;",
+  "zh": "(3) 可将任何财产出租任意期限，无须考虑法定限制或遗产管理及信托可能持续的时间。",
+  "ch": 13
+ },
+ {
+  "id": 85,
+  "en": "(4) to partition or improve any property, to demolish, remodel or erect buildings or other structures on any property, and to foreclose, extend, assign, release partially or discharge any lien on any property;",
+  "zh": "(4) 可分割或改良财产，拆除、改建或新建建筑及其他构筑物，并可强制执行、展期、转让、部分解除或全部清偿财产上的担保权。",
+  "ch": 13
+ },
+ {
+  "id": 86,
+  "en": "(5) to pay as expenses of administering my estate any costs which they may deem it advisable to incur for packing, shipping (to a beneficiary or otherwise), storing, insuring and otherwise dealing with any tangible personal property disposed of by this will;",
+  "zh": "(5) 对本遗嘱处分的有形动产，可将认为适宜的包装、运输（运往受益人处或其他地点）、保管、保险及其他处理成本作为遗产管理费支付。",
+  "ch": 13
+ },
+ {
+  "id": 87,
+  "en": "(6) to lend money to any beneficiary hereunder, either with or without security and on such other terms as they may deem appropriate;",
+  "zh": "(6) 可按认为适当的条件向任何受益人贷款，可要求担保，也可不要求。",
+  "ch": 13
+ },
+ {
+  "id": 88,
+  "en": "(7) to borrow money from anyone (including any individual or corporation serving in a fiduciary capacity hereunder) and to secure the repayment thereof by mortgage or pledge of any property;",
+  "zh": "(7) 可向任何人借款，包括依本遗嘱承担信义职责的个人或公司，并可抵押或质押任何财产以担保偿还。",
+  "ch": 13
+ },
+ {
+  "id": 89,
+  "en": "(8) to settle or compromise any claim in favor of or against my estate or any trust hereunder;",
+  "zh": "(8) 可对遗产或本遗嘱项下信托享有或面临的任何请求权作和解或妥协处理。",
+  "ch": 13
+ },
+ {
+  "id": 90,
+  "en": "(9) to vote in person or by proxy, or to refrain from voting, in respect of any securities, and to enter into any voting trust or similar agreement;",
+  "zh": "(9) 可就证券亲自行使表决权、委托他人投票或放弃投票，亦可签订表决权信托或类似协议。",
+  "ch": 13
+ },
+ {
+  "id": 91,
+  "en": "(10) with respect to any securities, to consent or object to any action or nonaction of any corporation, or of the directors, officers or stockholders of any corporation; and to deposit any securities under any reorganization or other agreement or with any committee, depositary, agent or trustee, and to pay fees, assessments and expenses relative thereto;",
+  "zh": "(10) 就任何证券，可赞成或反对公司或其董事、高管、股东的作为或不作为。可依重组或其他协议交存证券，或将证券交存委员会、保管人、代理人或受托人，并支付相关费用、摊款及开支。",
+  "ch": 13
+ },
+ {
+  "id": 93,
+  "en": "(11) to exercise or sell any rights of subscription or other rights received in respect of any securities;",
+  "zh": "(11) 可行使或出售因证券取得的认购权或其他权利。",
+  "ch": 13
+ },
+ {
+  "id": 94,
+  "en": "(12) to the extent that I can effectively authorize such action, to register securities in the name of any nominee, with or without indication of the capacity in which the securities shall be held, or to hold securities in bearer form;",
+  "zh": "(12) 在我能有效授权的范围内，可将证券登记在任何代名人名下，可注明或不注明持有身份，亦可持有不记名证券。",
+  "ch": 13
+ },
+ {
+  "id": 95,
+  "en": "(13) to employ legal counsel, accountants, investment advisers, brokers and other agents or employees, and to pay to them reasonable compensation without prior court approval;",
+  "zh": "(13) 可聘用法律顾问、会计师、投资顾问、经纪人及其他代理人或雇员，无须法院事先批准即可支付合理报酬。",
+  "ch": 13
+ },
+ {
+  "id": 96,
+  "en": "(14) to delegate to any investment adviser full or partial discretionary power with respect to the purchase, retention and sale of securities under investment management;",
+  "zh": "(14) 可就投资管理下证券的买入、持有和出售，向任何投资顾问授予全部或部分自主决定权。",
+  "ch": 13
+ },
+ {
+  "id": 97,
+  "en": "(15) to pay any taxes properly payable; to collect any tax refund; to file any tax return that may be required, to file any such return jointly with any other person and, as they shall deem appropriate, to claim any deduction and to exercise any right of election that may be available in connection with any such return; and in connection with the payment of any such tax, to make such adjustment, if any, as between income account and principal account as they shall deem equitable;",
+  "zh": "(15) 可缴纳应缴税款、领取退税、提交所需申报表或与他人联合申报，酌情申请扣除并行使申报相关选择权。就所缴税款，可在收益账户与本金账户之间作认为公平的调整。",
+  "ch": 13
+ },
+ {
+  "id": 98,
+  "en": "(16) notwithstanding any provisions of this will requiring the holding of two or more separate trusts, to hold, manage and invest any two or more of such trusts as a consolidated trust in which each separate trust shall have an appropriate undivided interest, or, if any two or more of such trusts shall be held on the same terms, to combine them into a single trust;",
+  "zh": "(16) 即使本遗嘱要求分别持有两项以上信托，也可将其作为合并信托统一持有、管理、投资，各信托享有适当的未分割份额。若多项信托条款相同，可合为单一信托。",
+  "ch": 13
+ },
+ {
+  "id": 99,
+  "en": "(17) to allocate to income account or to principal account, or in part to each, any money, stock distributions or other property received, and to charge to either of such accounts, or in part to each, any expense (including taxes, and interest and penalties relative thereto) paid or loss incurred, as they shall deem equitable, having due regard for the interests of the income beneficiaries and the remaindermen, and, in particular, to determine whether, and, if so, to what extent, (a) premiums on securities acquired at a premium shall be amortized, (b) account shall be taken of discounts in the case of securities acquired at a discount, (c) receipts from wasting investments shall be allocated to principal account, or (d) rentals from improved real property shall be withheld as a reserve for depreciation in respect of such property;",
+  "zh": "(17) 可兼顾收益受益人和剩余财产受益人的利益，公平地将收到的款项、股票分派或其他财产计入收益账户、本金账户或分计两者，并将费用（含税款及相关利息、罚款）或损失计入一方或双方。尤其可决定是否及在何种程度上摊销证券购入溢价、考虑购入折价、将耗竭性投资的收入计入本金，或从经改良不动产的租金中留存折旧准备。",
+  "ch": 13
+ },
+ {
+  "id": 100,
+  "en": "(18) to make any particular payment, division or distribution of income or principal in kind or in money or partly in each and without regard for the effect which the basis attributable to such property may have on the potential liability of the recipient or recipients for capital gains or other taxes, or for the manner in which any other payment, division or distribution may have been made, and, in the case of any division into shares, to make up the several shares of similar or of different property;",
+  "zh": "(18) 对任何收益或本金，可用实物、现金或二者结合支付、划分或分配，无须考虑有关财产的计税基础对接受人资本利得税等潜在税负的影响，也无须参照其他支付、划分或分配方式。划分份额时可用相似或不同财产组成各份。",
+  "ch": 13
+ },
+ {
+  "id": 101,
+  "en": "(19) to pay all legacies as soon after my death as is deemed practicable, without regard for the effect of the prompt payment on the interest of any person in the income from my estate;",
+  "zh": "(19) 可在我去世后认为可行的最早时间支付全部遗赠，无须顾及迅速支付对任何人享有遗产收益的权益有何影响。",
+  "ch": 13
+ },
+ {
+  "id": 102,
+  "en": "(20) except as otherwise provided in this will, in connection with the exercise of any discretionary powers with respect to payments of income or principal to any person, either to take into account or to disregard, as they shall deem appropriate in the particular circumstances, any financial resources which may be available to such person otherwise than under the provisions of this will;",
+  "zh": "(20) 除本遗嘱另有规定外，在酌情向任何人支付收益或本金时，可视具体情形决定是否考虑该人可从本遗嘱以外取得的其他财力。",
+  "ch": 13
+ },
+ {
+  "id": 103,
+  "en": "(21) to pay any amount, whether of income or of principal, or to distribute any property, which under any provisions of this will could be paid or distributed to a person under the age of 21 years (a) to such person notwithstanding his age or (b) to any individual or corporation acting in any jurisdiction as guardian of the person or property of such person or as custodian for such person under the Uniform Transfers to Minors Act or similar statute in force in the state of my domicile or any other jurisdiction, until the age of 21 years if permitted by law (and they are authorized to designate any individual or corporation, including one or more of themselves, as such custodian for the purpose of receiving such payment or distribution), in any case without requiring the recipient to qualify in any jurisdiction as donee of a power in trust or in any other capacity or to post any bond or other security;",
+  "zh": "(21) 对依遗嘱可给付未满 21 岁者的收益、本金或财产，可不论年龄直接给付本人，也可交给任何司法辖区内担任其人身或财产监护人的个人或公司，或交给依我住所地或其他辖区有效的《向未成年人转移财产统一法》或类似法规担任的保管人。法律允许时可保管至 21 岁。可指定任何个人或公司，包括执行人或受托人中的一人或多人，担任接收款项或财产的保管人。无论何种情况，均无须接收人在任何辖区取得受托权力受领人或其他身份资格，也无须提供保证或其他担保。",
+  "ch": 13
+ },
+ {
+  "id": 104,
+  "en": "(22) to apply for the benefit of any person any amount, whether of income or of principal, which under any provisions of this will could be paid directly to such person;",
+  "zh": "(22) 对依本遗嘱可直接支付给某人的任何收益或本金，可直接用于该人的利益。",
+  "ch": 13
+ },
+ {
+  "id": 105,
+  "en": "(23) if at any time any trusts on substantially identical terms shall be in existence under this will and under any trust agreement or the will of any other person, to combine such trusts by paying over the principal of the trust under this will to the trustees of the other trust or by receiving the principal of such other trust as an addition to the trust under this will;",
+  "zh": "(23) 若本遗嘱项下信托与任何信托协议或他人遗嘱项下信托的条款实质相同，可将本遗嘱信托本金交给另一信托的受托人，或接收另一信托的本金并入本信托，以合并这些信托。",
+  "ch": 13
+ },
+ {
+  "id": 106,
+  "en": "(24) to change the situs of any trust held hereunder; and, in connection with any such change and without any need to obtain the approval of any court, to elect that such trust shall be subject to the jurisdiction of, and to move the assets of such trust to, the state, country or place of the new situs; and, if such election shall be made, such trust shall be administered and the validity and effect of the provisions of this will applicable to such trust shall be determined in accordance with the laws of such jurisdiction;",
+  "zh": "(24) 可变更任何信托的所在地，并可在变更时无须法院批准，选择使信托受新所在地的州、国家或地区管辖，并迁移资产。如作此选择，信托管理以及本遗嘱相关条款的有效性与效力，均依该地法律确定。",
+  "ch": 13
+ },
+ {
+  "id": 107,
+  "en": "(25) to exercise the powers granted herein after the principal of any trust shall have become distributable and until the entire income therefrom and principal thereof shall have been distributed;",
+  "zh": "(25) 信托本金到达可分配时点之后，直至全部收益及本金分配完毕，仍可行使本遗嘱授予的权力。",
+  "ch": 13
+ },
+ {
+  "id": 108,
+  "en": "(26) to disclaim any interest or property which I, my estate or any trust hereunder shall be entitled to receive; and",
+  "zh": "(26) 可放弃我本人、我的遗产或本遗嘱项下信托有权取得的任何权益或财产。",
+  "ch": 13
+ },
+ {
+  "id": 109,
+  "en": "(27) generally to exercise in respect of any property any power which an absolute owner of such property would have.",
+  "zh": "(27) 概言之，可对任何财产行使其完全所有人所享有的一切权力。",
+  "ch": 13
+ },
+ {
+  "id": 110,
+  "en": "(B) My executors shall elect under Section 2056(b)(7) of the Internal Revenue Code to qualify all of the Marital Trust for the Federal estate tax marital deduction and no provision hereof shall apply to the Marital Trust that would prevent that qualification to the extent thus elected.",
+  "zh": "(B) 执行人须依《国内税收法典》第 2056(b)(7) 条作出选择，使整个配偶信托符合联邦遗产税婚姻扣除条件。在所选范围内，本遗嘱中妨碍该资格的规定均不适用于配偶信托。",
+  "ch": 13
+ },
+ {
+  "id": 112,
+  "en": "(C) My executors may in their absolute discretion (i) determine how the \"GST exemption\" under Section 2631 of the Internal Revenue Code shall be allocated, and, in connection with such determination, (ii) elect to divide and set apart the principal of any trust hereunder into two or more separate trusts (the Subtrusts), all Subtrusts to be governed by the provisions of this will applicable to the divided trust (except that my trustee may in my trustee's absolute discretion determine from which Subtrust any payment or distribution (including any distribution on termination) shall be made to any person who would have been authorized or entitled to receive such payment or distribution from the trust had it not been divided, but this exception shall not apply to payments of income from any Subtrust set apart from the Marital Trust).",
+  "zh": "(C) 执行人可全权决定如何分配《国内税收法典》第 2631 条下的隔代转移税（GST）免税额，并据此选择将任一信托本金分设为两个或更多独立子信托。子信托均适用原信托条款，但受托人可全权决定从哪个子信托向原信托可给付或应给付的人付款或分配，包括终止时分配。此例外不适用于从配偶信托分出的子信托所付的收益。",
+  "ch": 13
+ },
+ {
+  "id": 113,
+  "en": "(D) Any determination and any exercise or nonexercise of any election by my executors and my trustee or trustees shall be conclusive and binding on all persons having any interest in my estate or any trust hereunder, and none of my executors or trustees shall be liable for any act or omission, except for the willful misconduct or lack of good faith of such executor or trustee.",
+  "zh": "(D) 执行人及受托人作出的决定以及行使或不行使任何选择权，均为终局决定，对遗产或信托中所有权益人有约束力。除本人故意行为不当或缺乏善意外，执行人及受托人均不对作为或不作为承担责任。",
+  "ch": 13
+ },
+ {
+  "id": 114,
+  "en": "(E) I anticipate that the great majority of my estate will consist of Berkshire Shares. Without limiting the generality of any provisions contained elsewhere in this will, I direct that my executors shall not under any circumstances be liable or accountable for any loss which may result from retention of Berkshire Shares, and I direct my executors not to convert any class A Berkshire Shares into class B Berkshire Shares, except and until such time as Berkshire Shares are otherwise to be distributed to someone other than the Foundation or sold pursuant to the provisions hereof.",
+  "zh": "(E) 我预计遗产绝大部分将为伯克希尔股份。在不限制本遗嘱其他条款的前提下，我指示执行人在任何情况下均无须对保留这些股份可能造成的损失承担赔偿或其他责任。除非到了依本遗嘱将股份分给基金会以外的人或出售之时，执行人不得将 A 类股转为 B 类股。",
+  "ch": 13
+ },
+ {
+  "id": 115,
+  "en": "(F) If and so long as my estate shall then be open or in existence, as the case may be, and shall have meaningful voting power over Berkshire Shares, my executors shall request two seats on the Board of Directors of Berkshire Hathaway Inc., with one of those Directors being appointed to the governance committee of such Board (or its equivalent in existence from time to time).",
+  "zh": "(F) 在遗产尚未结清或仍然存续，且对伯克希尔股份仍享有实质表决权期间，执行人须请求伯克希尔·哈撒韦董事会的两个席位，其中一名董事进入该董事会的治理委员会或届时的同等机构。",
+  "ch": 13
+ },
+ {
+  "id": 117,
+  "en": "(G) I have entrusted my executors with important judgements with respect to my charitable intent. I have discussed my intent with my children, and I have the greatest confidence in their judgment and ability to carry this out. In order to insure that my executors shall not be subject to any personal liability by reason of such service, I hereby indemnify my executors, to the fullest extent permitted by law for all actions taken and judgements made in connection with their responsibilities hereunder. Such indemnification shall include an indemnity against any and all losses, claims, damages or liabilities (including legal fees and other expenses), except to the extent that any such loss, claim, damage or liability is determined in a final, non-appealable judgment by a court of competent jurisdiction to have resulted primarily and directly from the willful misconduct or bad faith of such person. If any term or provision of such indemnity is held by a court of competent jurisdiction to be invalid, void or unenforceable or against public policy, the remainder of the terms and provisions contained herein shall remain in full force and effect and to the fullest extent permitted by applicable law.",
+  "zh": "(G) 我将有关慈善意愿的重要判断交托执行人。我已与子女讨论，完全信任他们的判断及执行能力。为免执行人因履职承担个人责任，我在法律允许的最大范围内，就其履职中的全部行为及判断给予补偿，涵盖所有损失、索赔、损害或责任，包括法律费用等开支。但有管辖权法院在不可上诉的终局判决中认定主要且直接由该人故意不当行为或恶意引起的部分除外。若有管辖权法院裁定某项补偿条款无效、不可执行或违反公共政策，其余条款仍在适用法律允许的最大范围内完全有效。",
+  "ch": 13
+ },
+ {
+  "id": 118,
+  "en": "(H) I recognize that my estate may include some relatively illiquid securities. I direct my executors to consult with Ted Weschler in respect of the disposition of such illiquid securities. I do not anticipate that there will be any problem in selling any such illiquid securities during the time required for the settlement of my estate.",
+  "zh": "(H) 我知道遗产可能包含流动性较低的证券。我指示执行人就其处置征询泰德·韦施勒的意见。我预计在结清遗产所需期间出售这些证券不会有困难。",
+  "ch": 13
+ },
+ {
+  "id": 119,
+  "en": "FOURTEENTH: (A) No person at any time in office as an executor of this will or as a trustee of any trust hereunder shall be disqualified, by reason of holding such office, from serving as a director or officer of any corporation the securities of which shall constitute the whole or any part of my estate or any trust held hereunder, and any securities held hereunder may be voted for such individual or for any other individual, as a director or officer of any such corporation and such person may accept, without accountability therefor to my estate or any such trust, a salary or other compensation for services rendered to any such corporation.",
+  "zh": "(A) 任何在任执行人或受托人均不因其职务而丧失在遗产或信托全部或部分持有其证券的公司担任董事或高管的资格。所持证券可用于投票选任该人或其他人为董事或高管。该人可就为公司提供的服务接受薪金或其他报酬，无须向遗产或信托交代该项报酬。",
+  "ch": 14
+ },
+ {
+  "id": 121,
+  "en": "(B) I am familiar with the general rules of law (commonly referred to as the rule against \"self-dealing\" or as the rule of \"undivided loyalty\") under which actions, decisions or transactions by fiduciaries are held to be void or voidable if one or more of such fiduciaries is directly or indirectly interested therein in his individual capacity. I firmly believe that it will be in the best interests of my estate, of the trusts hereunder and of the beneficiaries thereof if the persons in office as executors and trustees hereunder are free to perform their duties as fiduciaries without regard to any such rule of law. Accordingly, I specifically direct that, in the case of any action, decision or transaction of my executors or my trustee or trustees hereunder in which one or more of them shall be directly or indirectly interested in his individual capacity, the propriety of such action, decision or transaction shall be judged in the same manner as if my executors or my trustees, as the case may be, were not so interested.",
+  "zh": "(B) 我了解通常称为禁止“自我交易”或要求“绝对忠诚”的一般法律规则。按这些规则，若一名或多名受信人以个人身份直接或间接拥有利害关系，其行为、决定或交易会被视为无效或可撤销。我坚信，允许执行人和受托人不受此类规则限制履职，最符合遗产、信托及受益人利益。因此，我特别指示，若执行人或受托人中有人以个人身份对某行为、决定或交易直接或间接有利害关系，应如同他们没有该利害关系一样评判其正当性。",
+  "ch": 14
+ },
+ {
+  "id": 122,
+  "en": "FIFTEENTH: (A) If there shall be any appreciable uncertainty as to the order of the deaths of any person referred to in this will and me, I direct that, for all purposes of this will, I shall be conclusively presumed to have survived such person.",
+  "zh": "(A) 若我与本遗嘱提及的任何人死亡先后存在显著疑问，就本遗嘱一切目的，均应确凿推定我后于该人死亡。",
+  "ch": 15
+ },
+ {
+  "id": 123,
+  "en": "(B) Notwithstanding the foregoing provisions hereof, if any person shall directly or indirectly attack, contest or file objections to the admission to probate of this will or any codicil hereto, or shall directly or indirectly object to or contest the transfer of all or any portion of my estate pursuant to the terms set forth herein, as determined by a majority of my executors in their absolute discretion, all provisions herein made for such person directly or indirectly shall lapse in the same manner as if such person had predeceased me in the case of an individual (or shall have ceased to exist prior to my death without any successor, in the case of a charitable organization) and the entire benefits which such person would have taken or might have been eligible to receive hereunder shall thereafter be disposed of as if such person had predeceased me in the case of an individual (or shall have ceased to exist prior to my death without any successor, in the case of a charitable organization), and I give, devise, bequeath and appoint the same accordingly; provided, however, that, if such person shall have been The Susan Thompson Buffett Foundation, the entire benefits which The Susan Thompson Buffett Foundation would have taken or might have been eligible to receive hereunder shall thereafter be distributed to such charitable organization or charitable organizations, and in such shares, as my executors shall determine in their absolute discretion.",
+  "zh": "(B) 即使前文另有规定，若多数执行人全权认定某人直接或间接攻击、争议或反对本遗嘱或其补充文件获准认证，或直接或间接反对、争议按本遗嘱转移全部或部分遗产，则为其直接或间接订立的一切安排均失效。对自然人视同先于我去世，对慈善组织视同在我去世前已终止且无继承者。其本可获得或可能有资格取得的全部利益亦照此处分，我据此赠与、遗赠并指定。但如该方为苏珊·汤普森·巴菲特基金会，其全部上述利益应转给执行人全权选定的一家或多家慈善组织，份额亦由执行人全权决定。",
+  "ch": 15
+ },
+ {
+  "id": 125,
+  "en": "SIXTEENTH: Wherever used in this will, except where the context shall clearly require otherwise:",
+  "zh": "本遗嘱中，除非上下文明显另有要求，下列用语按以下方式理解。",
+  "ch": 16
+ },
+ {
+  "id": 126,
+  "en": "(1) the term \"property\" shall include real, personal and mixed property, tangible or intangible, of any kind and wherever located, including securities and interests in any so-called common trust funds;",
+  "zh": "(1) “财产”包括任何种类、位于任何地方的有形或无形不动产、动产及混合财产，包括证券和所谓共同信托基金中的权益。",
+  "ch": 16
+ },
+ {
+  "id": 127,
+  "en": "(2) the term \"securities\" shall include bonds, mortgages, notes, obligations, warrants and stocks of any class, and such other evidences of indebtedness and certificates of interest as are usually referred to by the term \"securities\";",
+  "zh": "(2) “证券”包括债券、抵押权、票据、债务凭证、认股权证、各类股票，以及通常称为证券的其他债权凭证及权益证书。",
+  "ch": 16
+ },
+ {
+  "id": 128,
+  "en": "(3) the term \"executors\" or \"executor\" shall mean at any time the executors or executor then in office hereunder;",
+  "zh": "(3) “执行人”不论单复数，均指本遗嘱项下届时在任的一人或多人。",
+  "ch": 16
+ },
+ {
+  "id": 129,
+  "en": "(4) the term \"trustee\" or \"trustees\" shall mean at any time with relation to any trust hereunder the trustee or trustees of that trust then in office;",
+  "zh": "(4) “受托人”不论单复数，就本遗嘱任何信托而言，均指该信托届时在任的一人或多人。",
+  "ch": 16
+ },
+ {
+  "id": 130,
+  "en": "(5) the term \"SUSAN THOMPSON BUFFETT FOUNDATION\" shall mean the nonprofit organization organized under the laws of the State of Nebraska or any successor thereto;",
+  "zh": "(5) “苏珊·汤普森·巴菲特基金会”指依内布拉斯加州法律设立的该非营利机构或任何继承机构。",
+  "ch": 16
+ },
+ {
+  "id": 131,
+  "en": "(6) the term \"Internal Revenue Code\" shall mean the Internal Revenue Code of 1986, as amended, and reference to any section of the Internal Revenue Code shall refer to that section as in effect at the date hereof or corresponding provisions of subsequent Federal tax law in effect at the relevant time;",
+  "zh": "(6) “国内税收法典”指经修订的 1986 年《国内税收法典》。提及的任何条文指立遗嘱之日有效的该条，或相关时点有效的后续联邦税法相应规定。",
+  "ch": 16
+ },
+ {
+  "id": 132,
+  "en": "(7) the term \"charitable organization\" shall mean and include only an organization:",
+  "zh": "(7) “慈善组织”仅指同时满足以下条件的组织。",
+  "ch": 16
+ },
+ {
+  "id": 133,
+  "en": "(a) which is described in Sections 170(c), 2055(a), and 2522(a) of the Internal Revenue Code; and",
+  "zh": "(a) 符合《国内税收法典》第 170(c)、2055(a) 和 2522(a) 条所述条件。",
+  "ch": 16
+ },
+ {
+  "id": 134,
+  "en": "(b) which shall not, by any action or course of conduct, have so disqualified itself that any charitable deduction which (by reason of the nature of the purposes for which it was organized) would otherwise be available for Federal income, gift or estate tax purposes, in respect of property passing to such organization, would be disallowed;",
+  "zh": "(b) 未因任何行动或一系列行为丧失资格，致使转给该组织的财产因其设立宗旨原本可获的联邦所得税、赠与税或遗产税慈善扣除遭拒。",
+  "ch": 16
+ },
+ {
+  "id": 135,
+  "en": "(8) words in either the masculine or the feminine form shall be deemed to include or relate to both males and females and, when appropriate, corporations or other entities; and",
+  "zh": "(8) 阳性或阴性用语均兼指男性和女性，适当时也包括公司或其他实体。",
+  "ch": 16
+ },
+ {
+  "id": 136,
+  "en": "(9) words in either the singular or the plural number shall be deemed to include both the singular and the plural numbers.",
+  "zh": "(9) 单数或复数用语均兼含单数及复数。",
+  "ch": 16
+ },
+ {
+  "id": 137,
+  "en": "IN WITNESS WHEREOF, I have subscribed this will under my seal this 24th day of July 2024.",
+  "zh": "本人于 2024 年 7 月 24 日签署本遗嘱并加盖印章，以昭信守。",
+  "ch": 17
+ },
+ {
+  "id": 138,
+  "en": "On the date last above written, WARREN E. BUFFETT, in our presence, subscribed and sealed the foregoing instrument, declared it to be his last will and testament and requested us to witness it, whereupon we, still in his presence and in the presence of each other, have signed our names below.",
+  "zh": "于上述日期，沃伦·E·巴菲特在我们面前签署并盖印上述文书，声明这是他的最后遗嘱并请求我们见证。随后，我们在他仍在场且彼此在场时于下方签名。",
+  "ch": 17
+ },
+ {
+  "id": 139,
+  "en": "I, WARREN E. BUFFETT, the testator, sign my name to this instrument this _____ day of ______________ 2024, and being first duly sworn, do hereby declare to the undersigned authority that I sign and execute this instrument as my last will and that I sign it willingly or willingly direct another to sign for me, that I execute it as my free and voluntary act for the purposes therein expressed and that I am eighteen years of age or older or am not at this time a minor, and am of sound mind and under no constraint or undue influence.",
+  "zh": "本人沃伦·E·巴菲特为立遗嘱人，于 2024 年 __ 月 __ 日签署本文书。经正式宣誓，本人向下方签署的主管人员声明，本人将此文书签署并订立为最后遗嘱，系自愿签署或自愿指示他人代签，且出于自由意志为文中所述目的订立。本人已年满十八岁或目前并非未成年人，心智健全，未受胁迫或不当影响。",
+  "ch": 18
+ },
+ {
+  "id": 140,
+  "en": "We, __________________, __________________ and __________________, the witnesses, sign our names to this instrument, being first duly sworn, and do hereby declare to the undersigned authority that the testator signs and executes this instrument as his last will and that he signs it willingly or willingly directs another to sign for him, and that he executes it as his free and voluntary act for the purposes therein expressed, and that each of us, in the presence and hearing of the testator, hereby signs this will as witness to the testator’s signing, and that to the best of his knowledge the testator is eighteen years of age or older or is not at this time a minor, and is of sound mind and under no constraint or undue influence.",
+  "zh": "我们 __、__ 及 __ 作为见证人签署本文书。经正式宣誓，我们向下方签署的主管人员声明，立遗嘱人将此文书签署并订立为其最后遗嘱，自愿签署或自愿指示他人代签，且出于自由意志为文中目的订立。我们各自在立遗嘱人眼前和听力所及范围内签署，见证其签名。据各人所知，立遗嘱人已年满十八岁或目前并非未成年人，心智健全，未受胁迫或不当影响。",
+  "ch": 18
+ },
+ {
+  "id": 141,
+  "en": "Subscribed, sworn to and acknowledged before me by Warren E. Buffett, the testator, and subscribed and sworn to before me by __________________, __________________ and __________________, witnesses, this _____ day of ______________ 2024.",
+  "zh": "立遗嘱人沃伦·E·巴菲特在本人面前签署、宣誓并确认，见证人 __、__ 及 __ 在本人面前签署并宣誓。日期为 2024 年 __ 月 __ 日。",
+  "ch": 18
+ }
+]</script><script>const categories=['投资策略','股权管理','财富传承','慈善与基金会','风险与税务','治理与激励']
+const refs=[
+['伯克希尔 · 2013 年致股东信 · 投资建议','https://www.berkshirehathaway.com/letters/2013ltr.pdf#page=19'],
+['伯克希尔 · A、B 类股权利比较','https://www.berkshirehathaway.com/compab.pdf'],
+['美国法典 · 26 USC § 2056(b)(7)','https://www.law.cornell.edu/uscode/text/26/2056'],
+['美国法典 · 26 USC § 2631','https://www.law.cornell.edu/uscode/text/26/2631']]
+const notes=[
+[3,5,'three individuals serving as executors','三名自然人担任','谁来接手遗产管理？','三人共同执行，另备至少三名候补。格林伯格排第一，其他两人只是建议人选。','提前写好补位顺序，能减少交接时重新选人的等待。名单耗尽后，还有董事会指定人选。','人数有保障，分歧仍可能存在。应分开阅读执行人和基金会的表决规则。',73],
+[4,5,'in writing to serve as such trustee without compensation','书面同意无偿任职','配偶信托的书面承诺','两名受托人选须书面同意免费任职。','把接受报酬条件设为任职前提，能避免交接后再谈管理费。','律师费等专业开支另有安排，无偿受托不等于零成本。',9],
+[5,5,'appoint an individual to serve as his successor','指定一名自然人在其离任时接任','继任安排可以更新','第九条以外的信托允许现任受托人预选后任，生效前可替换。','遇到健康或意愿变化，书面替换使名单能随情况调整。','这项授权明确排除了配偶信托。',7],
+[7,5,'designated by the Board','董事会选定','最后由谁补位？','没有合格且愿意接手的人时，由伯克希尔董事会选人。','这为个人名单全部失效的情形保留了机构层面的选择。','被选者仍须接受无偿任职条件。',3],
+[8,5,'maximum applicable total compensation','报酬上限','执行人的报酬有多高？','每名子女每年上限 100 万美元，其他执行人各 25 万，零头按比例计算。','上限按人、按年计。假设三名子女均任职半年且取足上限，合计为 150 万美元。','上限并非承诺支付额。按年计费也意味着管理期越长，累计成本可能越高。',4],
+[9,5,'negotiate an hourly fee','按小时计费','资产越多，律师费就越高吗？','协商时薪，按月结清实际服务，排除按资产规模计费。','若持股价格翻倍但事务量不变，收费基础不会随资产升值翻倍。','工时仍可能增加。核对每月服务内容和时数，才能判断费用是否合理。',8],
+[11,5,'render any annual or other periodic accountings','年度及其他定期账目','减轻程序负担的代价','在可有效安排的范围内免除部分担保、报告及事先审批义务。','受信人可能更快处置财产，但受益人也可能少一条定期获知信息的渠道。','授权有范围限制，实际适用仍取决于相关法律。',121],
+[12,4,'my debts','债务','先盘点需要现金的项目','执行人应适时清偿债务、丧葬费与管理费。','账面资产规模很大，也可能与账单到期时间错配。下一条解释了最不愿先卖的资产。','本句没有给出金额或各项债务的法定受偿顺序。',14],
+[13,4,'without apportionment','不向任何受遗赠人或其他人分摊','谁实际负担税款？','原则上由遗产统一支付，婚姻扣除信托的追偿和放弃权利引起的特定税款另行处理。','统一支付会影响最终剩余财产规模。计算实际分配时，应先找出例外。','仅凭明列的遗赠金额推不出最终税负。',110],
+[14,4,'cash or other property readily convertible into cash','现金或其他易变现财产不足','为什么先用现金？','执行人须先判断现金及易变现财产能否支付各项费用和遗赠。','缓冲资金可以减少因账单到期而仓促卖股的压力，同时保留表决权。','现金不足时允许例外，还要对照第十二条的最后手段条件。',64],
+[19,2,'sold, distributed','出售、分给','难以均分的实物','未明确处分的有形物品交由担任执行人的子女决定。','出售便于分钱，直接分物则能保留纪念意义。','裁量范围只涉及本项所述的剩余有形动产。',20],
+[20,2,'fair market value','公允市值','农场给一个人，如何平衡？','霍华德取得农用物业时，其他两名健在子女分别获加同等市值的款项。','若核定价值为 500 万美元且三人都健在，另外两人各加 500 万，新增资金需求合计 1,000 万。','示例仅演示算法。实物留给使用者，补偿款却要另备流动资金。',47],
+[21,2,'5505 Farnam Street','法纳姆街 5505 号','住宅与配套财产一起转移','妻子健在时取得住宅、维护用品及相关保单等权益。','房屋使用依赖附属设施和维护工具，一并安排可以减少交接缺口。','持有房屋仍会产生持续开支。',53],
+[22,2,'tenants-in-common','按份均等共有','土地按份共有','多人健在时平分权益，一人健在时由其全部取得。','等分产权可以保留整块土地，同时产生共同管理的需求。','产权份额相等并不能解决未来使用或出售时的所有分歧。',20],
+[24,2,'each employee','每位','总部员工的额外遗赠','符合岗位、连续任职期和工作天数条件者各获 10 万美元，且不抵扣其他遗赠。','受赠人数取决于去世时的用工情况。若有十名合格员工，本项便需 100 万美元。','同一人可能也在具名清单中，统计时应考虑叠加。',25],
+[26,2,'forgive and cancel','免除','免债也是财富转移','免除特定抵押贷款的未偿本息，另须解除抵押。','受益人少了一笔负债，遗产同时放弃一项应收债权。','原文没有未偿余额，不能将初始借款额当作遗赠价值。',25],
+[44,2,'pass to her heirs','转给她的继承人','谁最终受益？','解释未给卢米斯安排上述现金遗赠的原因。','以最终使用者为判断依据，再把不同种类的财产分开安排。','她仍是著作权的第一受赠人，也是应急信托的受益人之一。',45],
+[45,2,'all my copyrights','全部成文法及普通法上的著作权','著作权的后备归属','著作权先给卢米斯，条件不满足则转给指定基金会。','无形财产权利可能跨越多代，也需要写清接手顺序。','部分版权最初授予公司，不能由此推定个人拥有公司作品的所有权利。',44],
+[46,3,'Twenty-five million Dollars','2,500 万美元','慈善遗赠的资格条件','给贾因基金会的款项以其届时仍作为慈善组织存续为条件。','把赠款与到时的机构状态挂钩，避免仅依赖今天的名称。','这笔款项独立于剩余遗产的两条分配路径。',66],
+[47,2,'Twenty Million Dollars','2,000 万美元','每名子女的基础遗赠','三名子女中每名健在者各得 2,000 万美元。','三人均健在时基础金额共 6,000 万美元。农场的价值补偿另加。','这里列明的是基础金额，不能用它概括子女得到的全部财产。',20],
+[48,2,'Five hundred thousand Dollars','50 万美元','按人计算的定额遗赠','九名具名对象每名健在者获 50 万美元。','若全部健在，合计为 450 万美元。人数改变会改变总额。','这与多人共用一笔应急信托本金的方式不同。',56],
+[49,0,'continue to hold these interests','终身持有','终身持有是建议吗？','Uniway Partners 权益均分，并建议子女终身持有。','分配归属与持有期限使用了不同语气，给接手人留出判断空间。','原件未给出估值、收益或退出条件。',50],
+[50,4,'fractional interests shall be sold','出售该项权益','飞机份额何时退出？','合同到期或指定的结清节点，取较早者。停止付费即出售并均分所得。','继续使用有成本，退出节点避免管理期结束后仍由遗产付费。','成交价格和期间开支均未披露。',49],
+[52,2,'One hundred million Dollars','1 亿美元','把本金和日常给付分开','妻子健在时，1 亿美元进入独立的配偶信托。','受托人管理资产，妻子按约取得收益，还可获本金支持。','给付规则和投资建议分列两款。',53],
+[53,2,'two percent (2%)','2%','2% 如何补足？','全年以年初市值的 2% 为基准。净收益低于基准则补差，超过时仍支付全部净收益。','拖动下方净收益，比较两项金额。基准随年初市值变化，不能视作固定回报。','不足一年按日折算，另行酌付本金未纳入示例。',55],
+[55,0,'90% in one or more low-cost S&P 500 index funds','90% 投入一只或多只低成本标普 500 指数基金','为什么是 90% 与 10%？','配偶信托建议约九成配置低成本标普 500 指数基金，余下约一成配置期限不超过两年的美国政府证券。','指数基金分散单家公司风险，短债可为给付提供缓冲。巴菲特在 2013 年致股东信中也强调了低费用。','这是建议。若股票部分下跌 40%、短债价格不变，组合仍会下跌约 36%。家庭支出和承受力各不相同。',53,0],
+[56,2,'principal of a separate trust','独立信托的本金','多人共用的应急资金','2,000 万美元共用，净收益并入本金。满 25 年或最后一位受益人去世时终止，取较早者。','仅在出现需要时支用，剩余本金最终转向慈善。','个人没有约定的固定份额，早期支用会影响后来可用的资金。',58],
+[58,4,'emergency medical expenses','紧急医疗费','什么情况能动用本金？','受益人若不严重消耗自身资本便无法负担的意外或疾病非常支出，可由信托支付。','可以直接支付给医疗机构，受托人还可在财务灾难时帮助维持生活。','非常开支及给付金额均需判断，普通医疗费用没有自动报销承诺。',59],
+[59,4,'monthly payments','按月给付','投资失败后的安全网','欺诈、严重投资失误或担保责任等可纳入个人财务灾难的判断。','按月维持生活，能把援助与一次性补回全部投资损失区分开。','受托人决定是否符合条件、金额及持续时间。',60],
+[60,0,'90% in one or more low-cost S&P 500 index funds','90% 投入一只或多只低成本标普 500 指数基金','同一配置，不同的用钱时间','应急信托也建议约九成指数基金、一成两年以内美国政府证券。','按初始本金估算，短债约 200 万美元。多名受益人可能同时申请紧急支出。','若市场下跌与求助高峰重叠，短债未必够用。配偶信托按季支付的规律在这里并不存在。',55,0],
+[61,2,'age of 25 years','未满 25 岁','年轻受益人如何过渡？','可为未满 25 岁的孙辈及更远后代留存全部或部分财产。','生活及教育优先用收益，必要时动本金，其余收益累积。','25 岁只是三个终止条件之一。另有未满 21 岁的支付方式条款。',103],
+[63,2,'Residuary Estate','剩余遗产','剩余遗产怎样划定？','先扣除前文已有效处分的财产，再排除仅因指定权而可处分的财产。','要分析慈善流向，应先确定哪些财产真正进入这个范围。','文中没有提供计算最终余额所需的全部估值。',66],
+[64,1,'as a last resort','最后手段','何时才可以卖掉伯克希尔？','结清前原则上持有。慈善项目预计十二个月内用款时可向机构分股，必要时亦可最后卖股筹款。','把项目拨款时间与股票处置相连，可以保留尚不急用的股权。','直接分股与遗产出售筹款是两种不同的例外。',14],
+[66,3,'All Berkshire Shares','全部伯克希尔股份','剩余股份交给谁？','家族基金会接收剩余遗产中的全部伯克希尔股份，另加 1,000 万美元。','股票和现金分别提供所有权与即期支付能力。对照下一项，其他剩余财产走另一条路径。','不能从这项安排推算股份数量或两个基金会的资产比例。',67],
+[67,3,'not longer than 12 years','不超过 12 年','12 年针对哪笔钱？','请求苏珊·汤普森·巴菲特基金会按年拨出本条转入的财产，12 年是合理期限的示例。','逐年用完有助于把资金用于近期项目，也要求组织持续找到合适的受赠方。','这个请求不涵盖基金会原有全部资产，也没有要求每年等额拨付。',70],
+[68,3,'charitable trust or charitable corporation','慈善信托或慈善法人','谁来搭建新基金会？','执行人选择设立地及组织形式，治理文件须纳入指定规则。','允许选择载体，同时预设投票、接班与财产使用原则。','基金会的资产不能等同于家族成员的个人财产。',69],
+[69,3,'No part of the principal or income','本金或收益的任何部分','家人治理，谁能获益？','基金会只为列明的公益目的运营，禁止私人分取资产。','把决策权留给可信任的人，同时约束最终用途。','基金会清算时也不能由董事分走剩余资产。',71],
+[70,3,'within 20 years of my death','去世后 20 年内','20 年是硬期限吗？','巴菲特希望家族基金会在他去世后 20 年内分完资产并结束运作。具体决定交给受托人或董事会。','保留选择项目和调整拨款速度的空间，市场低迷时尤其重要。','慈善信托形式另受文中所列存续规则约束。切勿把另一基金会的 12 年示例套用在这里。',67],
+[71,5,'successor trustees or Board members','至少三名继任人','无偿治理如何延续？','初任三人来自遗嘱执行人，另须常备至少三名有序候选人。','同一批人可将管理经验带到基金会，书面顺序降低突然空缺的影响。','执行人报酬上限不适用于基金会任职。',8],
+[73,5,'by majority decision','多数决定','何时少数服从多数？','伯克希尔股份投票用多数规则，行使其他权力须一致。','三人均在任时，股票表决两人便可决定，慈善拨款则要三人同意。','一致同意让每人都能阻止决定，也可能让项目停滞。',71],
+[77,1,'regardless of any lack of diversification','无须考虑投资是否足够分散','为什么允许集中持仓？','明确允许基金会保留收到的伯克希尔股票，即使组合不够分散。','持股同时承载表决权。卖出分散风险，也可能削弱治理影响力。','责任豁免不会消除基金会实际承担的市值波动。',79],
+[79,1,'Class A Berkshire Shares','A 类股','转换股票会损失多少票权？','鼓励尽可能久地保有尽可能多的 A 类股。','按伯克希尔的股权说明，1 股 A 可换 1,500 股 B。每股 B 的票权为 A 的万分之一，转换后合计仅保留 15%。','经济权益相当，表决权却不相等，而且不能反向转换。',114,1],
+[80,1,'two seats','两个席位','基金会为何争取两个席位？','持股仍有实质表决权时，鼓励申请两席，其中一席进入治理委员会。','即使资金最终会拨出，持有期间仍希望参与治理。','申请不代表必然当选，原文也没有量化实质表决权的门槛。',115]
+]
+for(const r of rows.filter(r=>r.id===25||r.id>=27&&r.id<=43)){
+ const name=r.en.match(/to (?:my neighbor, )?(.+?), if/)[1],amount=r.zh.match(/\d+ 万美元/)[0]
+ notes.push([r.id,2,r.en.match(/\$[\d,]+/)[0],amount,name+' 的定额遗赠','若在立遗嘱人去世时健在，'+name+' 获赠 '+amount+'。','固定金额不随遗产市值同比变化。可在下方清单中比较各笔款项对现金的需求。','这笔遗赠附有生存条件。员工额外遗赠是否适用，需另看任职情况。',24])
+}
+notes.push(
+[74,5,'willful misconduct','故意不当行为','受托人的责任边界','设置个人责任例外与证据要求。','降低正常判断失误带来的个人风险，有助于接受长期任职。','不能据此排除故意不当行为责任。',75],
+[75,5,'expenses (which may be advanced)','可预付的费用','争议成本由谁承担？','任职相关索赔中的补偿可涵盖律师费等支出。','费用预付能减少个人垫资压力，也可能占用公益资金。','受法律允许范围和故意不当行为例外限制。',74],
+[76,5,'periodic accountings','定期账目','基金会的报告负担','在许可范围内免除指定的担保和定期账目义务。','可以减少例行程序成本。','外部程序减少后，内部记录仍有核对价值。',11],
+[82,0,'invest in any property','投资任何种类的财产','宽授权与具体建议','授权范围包括关联方发行的证券。','具体的信托配置建议与一般投资权限应分别理解。','可投资不代表适合投资，关联关系也值得检查。',55],
+[83,4,'for cash or on credit','现金或赊售','成交不等于收现','允许赊售、交换及授予选择权。','多种交易形式可能有助于寻找买方，但赊售会留下应收款。','账单到期时要看实际到账日与对方信用。',14],
+[84,4,'lease any property','出租任意期限','租约可跨过管理期','允许安排长期租赁。','租金现金流和所有权交接可以在不同时间发生。','长租可能限制新业主使用。',85],
+[85,4,'partition or improve','分割或改良','实物资产的处置空间','可分割改良财产并处置担保权。','产权整理和修缮可能改善可售性。','开工前仍要权衡费用与潜在价值。',84],
+[86,4,'storing, insuring','保管、保险','实物也有交付成本','运输、保管、保险等可列为管理费。','接受物品和承担运输费用可由不同主体完成。','这些费用会减少可分配余额。',12],
+[87,4,'lend money','贷款','受益人也可以借款','可以有担保或无担保放贷。','贷款安排保留还款请求权，有别于直接给付。','无担保时须关注违约对其他受益人的影响。',88],
+[88,4,'borrow money','借款','借款能否避免急售？','可借入资金并以财产担保。','若资金缺口短暂，借款可能留出更多处置时间。','利息、还款和抵押品价格波动都会增加压力。遗嘱没有说实际借了款。',14],
+[89,4,'settle or compromise','和解或妥协','索赔也有时间成本','可和解处理双向请求权。','接受较低和解额可能减少诉讼费用与等待。','放弃的潜在回收额需与确定性权衡。',75],
+[90,1,'by proxy','委托他人投票','投票与持股可以分开','允许委托投票、弃权或订立表决权协议。','实际参与决策的人未必是直接管理资产的人。','基金会股份投票另有多数决规定。',73],
+[91,1,'reorganization','重组','公司重组时如何参与？','可交存证券、表态并承担相关费用。','重组期间可能须在期限内选择方案，提前授权方便行动。','并未预先选定任何方案。',93],
+[93,1,'rights of subscription','认购权','认购还是出售？','证券附带权利可以行使或出售。','行使可能需要追加现金，出售则可回收权利价值。','须结合价格和到期日判断。',91],
+[94,1,'nominee','代名人','证券登记安排','在有效授权范围内可用代名人登记。','登记名义与受益归属可能不同。','对账需要保留实际归属记录。',90],
+[95,5,'reasonable compensation','合理报酬','哪些专业服务可以付费？','经纪人、律师、会计师等可获合理报酬。','把受托人的无偿任职与外部专业服务分开处理。','律师仍须遵循专门的计费条款。',9],
+[96,0,'discretionary power','自主决定权','交易权可以交给顾问','证券买卖及持有判断可全部或部分委托。','授权范围决定谁能在市场变化时直接行动。','原文没有指定管理产品、费用或业绩目标。',95],
+[97,4,'claim any deduction','申请扣除','税务选择的影响','允许申报、退税和调整税款归属。','同一笔税记入本金或收益，可能由不同受益人承担。','一般授权之外还要核对专项选择。',110],
+[98,0,'consolidated trust','统一持有、管理、投资','合并投资与分开记账','多个信托可统筹投资，各自保留相应权益。','交易可以集中处理，实际收益仍须按权益划分。','条款相同才涉及本项后一种直接合一方式。',105],
+[99,2,'income beneficiaries and the remaindermen','收益受益人和剩余财产受益人','收益和本金怎样划分？','要求公平兼顾当前和未来受益人。','例如将部分租金留作折旧准备，会降低当期分配，同时为房产维护留出资源。','会计归类会改变不同人的实际所得。',53],
+[100,4,'in kind or in money','实物、现金','等值分配的税后差异','允许实物或现金分配，并可不考虑计税基础影响。','两项相同市值资产可能有不同的历史成本。','市值相等不保证出售后的净额相等。',99],
+[101,4,'as soon after my death','最早时间','支付速度与收益','允许尽早支付遗赠。','缩短等待，也会减少留在遗产内的生息资产。','还要考虑变现顺序。',64],
+[102,2,'financial resources','其他财力','是否考虑受益人的其他资源？','一般允许结合实际选择是否考虑。','这一弹性可以应对不同家庭处境。','紧急医疗条款有专门条件，不能忽略。',58],
+[103,2,'under the age of 21 years','未满 21 岁','未满 21 岁怎样领取？','列出直接支付、监护人或保管人接收等路径。','谁代收与是否留存为信托是两个问题。','第十一条的 25 岁规则仅涉及规定的后代。',61],
+[104,2,'for the benefit','用于该人的利益','付款给谁与谁受益','可直接为受益人利益支出。','例如直接支付服务费用，可以减少中转环节。','须核对支出是否真正惠及指定对象。',58],
+[105,5,'combine such trusts','合并这些信托','跨文件合并信托','可与其他文书下实质相同的信托合并。','减少重复管理的可能性。','仅有投资组合相似未必满足条款相同的要求。',98],
+[106,4,'change the situs','变更任何信托的所在地','迁移也会改变适用规则','允许迁址及选择新辖区。','管理地点和资产所在地可一起改变。','迁移可能影响条款效力，不能仅凭文本推定税务效果。',97],
+[107,5,'until the entire income','直至全部收益','分配期仍需管理','权限持续到本息全部分完。','到期和最终交付之间仍可能需要交易。','可分配并不表示已经到账。',101],
+[108,4,'disclaim any interest','放弃','何时放弃财产权利？','允许放弃可取得的权益。','附带成本或责任的资产可能需要额外判断。','第四条另列特定放弃行为的税款分摊。',13],
+[109,5,'absolute owner','完全所有人','一般权力有多宽？','概括授予类似所有人的处置权。','为前文未逐一列明的事务预留空间。','具体限制仍须逐项阅读。',114],
+[110,4,'marital deduction','婚姻扣除','配偶信托的税务选择','指示执行人就整个配偶信托作出第 2056(b)(7) 条选择。','该条涉及符合条件的可终止权益财产。信托给付条款与税务资格须一并考虑。','不能从遗嘱文字断定最终获准扣除额。',53,2],
+[112,4,'GST exemption','隔代转移税（GST）免税额','为何保留拆分信托的权力？','执行人可分配免税额并决定是否设立子信托。','拆分使不同部分可以分别记录，原则上沿用原有给付安排。','配偶信托的收益支付另有限制。没有足够数据算出节税额。',97,3],
+[113,5,'lack of good faith','缺乏善意','判断失误与责任','为决定和选择设定责任例外。','让执行人能够在不确定条件下选择。','注意故意不当行为和缺乏善意的例外。',117],
+[114,1,'not to convert','不得将 A 类股转为 B 类股','遗产阶段的转换限制','给家族基金会以外对象分配或依约出售之前，执行人不得提前转换。','转换后合计票权只有原来的 15%，提前转换会提前丢失治理影响力。','这里约束执行人。基金会接手后的语气是鼓励。',79,1],
+[115,1,'two seats','两个席位','谁在结清前争取董事席位？','遗产存续且有实质表决权时，执行人须申请两席。','在遗产与基金会之间安排连续的治理参与。','须提出请求，结果仍未确定。',80],
+[117,5,'indemnify my executors','给予补偿','执行人的履职补偿','涉及损失、索赔与法律开支，附终局裁判等例外。','个人责任与职务风险分开，可能降低接手顾虑。','补偿开支与任职报酬应分别计算。',8],
+[118,4,'illiquid securities','流动性较低的证券','难卖的证券由谁把关？','执行人须征询韦施勒意见。','缺少活跃买家时，出售规模和时间可能影响成交价格。','巴菲特对出售进度的预期并非成交保证。',14],
+[119,5,'salary or other compensation','薪金或其他报酬','兼任公司职务的收入','允许在所投资公司任职并取得公司报酬。','受托人职位与公司职务对应不同的付费来源。','双重身份可能产生利益冲突。',121],
+[121,5,'self-dealing','自我交易','利益冲突如何审视？','立遗嘱人要求按没有个人利害关系时的方式评价交易。','安排给予熟悉业务的人员更大空间，独立估值与决策记录也更值得关注。','这是遗嘱表达的意愿，不能据此断言所有关联交易都有效。',119],
+[123,2,'shall lapse','均失效','争议可能改变财产去向','遗嘱对提出特定争议的受益人设置利益失效安排。','若涉及指定基金会，原文另设替代慈善分配路径。','条款在具体案件中的效力需单独判断。',67])
+notes.sort((a,b)=>a[0]-b[0])
+</script><script>const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)]
+const icons={menu:'M3 6h18M3 12h18M3 18h18',close:'M5 5l14 14M5 19L19 5',pen:'M4 15L16 3l5 5-12 12-6 1ZM13 6l5 5M12 21h9'}
+$$('[data-icon]').forEach(b=>{b.title=b.textContent||b.getAttribute('aria-label');b.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[b.dataset.icon]+'"/></svg>')})
+const names='开篇声明|撤销既往遗嘱|执行人与受托人|费用与债务|税款与变现顺序|个人物品与档案|不动产分配|员工与亲友遗赠|子女及家族遗赠|配偶信托|应急援助信托|年轻后代信托|剩余遗产与基金会|财产管理权限|兼任与利益冲突|继承条件与争议|术语与解释|签署与见证|宣誓书（空白）'.split('|')
+const roman='序 I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI 末 附'.split(' ')
+const byId=i=>rows.find(r=>r.id==i),note=i=>notes.find(n=>n[0]==i),pad=i=>String(i).padStart(2,'0')
+const pref={mode:0,pos:0,opened:[],anchor:null}
+try{
+ const progress=JSON.parse(localStorage.getItem('will-v1'))
+ if(progress)for(const key of Object.keys(pref))if(key in progress)pref[key]=progress[key]
+}catch{}
+function persist(){if($('article'))pref.opened=$$('article.open').map(a=>a.id);try{localStorage.setItem('will-v1',JSON.stringify(pref))}catch{}}
+let chapter=-1
+const main=$('main'),side=$('aside'),nav=$('nav'),shade=$('#shade'),detail=$('#detail'),list=$('#list')
+const modes=['英文','中英对照','中文']
+function mode(i){
+ pref.mode=i
+ main.className='m'+i
+ $('#mode').textContent=modes[i]
+ $('#mode').title='切换至'+modes[(i+1)%3]
+ persist()
+}
+function keepPosition(el,fn){
+ const top=el?.getBoundingClientRect().top
+ fn()
+ if(el&&scrollY>0)scrollBy(0,el.getBoundingClientRect().top-top)
+ refresh()
+}
+function closePanels(){
+ const a=$('mark.active')
+ const anchor=a&&a.getBoundingClientRect().bottom>0&&a.getBoundingClientRect().top<innerHeight?a:$$('article').find(x=>x.getBoundingClientRect().bottom>70)
+ keepPosition(anchor,()=>{
+  for(const el of [nav,side,shade])el.classList.remove('show')
+  $$('mark.active').forEach(m=>m.classList.remove('active'))
+ })
+}
+$('#menu').onclick=()=>{nav.classList.add('show');shade.classList.add('show')}
+shade.onclick=$('.close').onclick=closePanels
+document.addEventListener('click',e=>{
+ if(side.classList.contains('show')&&!e.target.closest('aside,mark'))closePanels()
+},true)
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')closePanels()
+})
+$('#mode').onclick=()=>keepPosition($$('article').find(a=>a.getBoundingClientRect().bottom>75),()=>{
+ $$('article.open').forEach(a=>a.classList.remove('open'))
+ mode((pref.mode+1)%3)
+})
+function paragraph(r,lang){
+ const n=note(r.id),orig=r[lang],s=n&&n[lang==='en'?2:3]
+ let txt=orig
+ if(n){
+ const extra={
+  55:['10% invested in short-term U.S. government securities','10% 投入期限不超过两年的美国短期政府证券'],
+  60:['10% invested in short-term U.S. government securities','10% 投入期限不超过两年的美国短期政府证券'],
+  73:['by unanimous decision','一致同意'],
+  8:['Two hundred fifty thousand Dollars','25 万美元'],
+  14:['shall not sell or otherwise dispose','不得为支付'],
+  53:['quarter-annually','按季'],
+  56:['twenty-five (25) years','满 25 年'],
+  66:['Ten million Dollars','1,000 万美元'],
+  64:['within twelve months','十二个月内'],
+  24:['One hundred thousand Dollars','10 万美元']
+ }[r.id]
+ for(const match of [s,extra?.[lang==='en'?0:1]].filter(Boolean))txt=txt.replace(match,'<mark role="button" tabindex="0" class="c'+n[1]+'" title="'+n[4]+'">'+match+'</mark>')
+ }
+ return '<p tabindex="0" class="'+lang+'" lang="'+lang+'">'+txt+'</p>'
+}
+function render(){
+ const opened=pref.opened
+ $('#reader').innerHTML=names.map((name,k)=>'<section id="s'+k+'">'+(k?'<h2><span>'+roman[k]+'</span>'+name+'</h2>':'')+rows.filter(r=>r.ch===k).map(r=>'<article id="r'+r.id+'" class="'+(opened.includes('r'+r.id)?'open':'')+'">'+paragraph(r,'en')+paragraph(r,'zh')+'</article>').join('')+'</section>').join('')
+}
+function jump(i,translate=true){
+ closePanels()
+ const a=$('#r'+i);if(translate)a.classList.toggle('open',pref.mode===0)
+ a.scrollIntoView();a.classList.add('flash');setTimeout(()=>a.classList.remove('flash'),1100)
+}
+$('#reader').onclick=e=>{
+ const a=e.target.closest('article')
+ if(!a||getSelection().toString())return
+ if(e.target.closest('mark'))show(+a.id.slice(1),e.target.closest('mark'))
+ else {a.classList.toggle('open');refresh();persist()}
+}
+$('#reader').onkeydown=e=>{if(['Enter',' '].includes(e.key)&&e.target.matches('p,mark')){e.preventDefault();e.target.click()}}
+function refresh(){
+ const y=scrollY,ratio=Math.min(100,Math.round(100*y/Math.max(1,document.documentElement.scrollHeight-innerHeight)))+'%'
+ $('#percent').textContent=ratio
+ const c=$$('section').filter(s=>s.getBoundingClientRect().top<=(innerWidth<=800?85:36)).length-1
+ const next=Math.max(0,c)
+ if(chapter!==next){chapter=next;$$('.navitem').forEach((b,i)=>b.classList.toggle('on',i===chapter))
+ const b=$('.navitem.on');if(b&&(b.offsetTop-list.scrollTop>list.clientHeight+20||b.offsetTop<list.scrollTop+65))list.scrollTop=b.offsetTop-list.clientHeight/2}
+ pref.pos=y
+ const visible=$$('article').find(a=>a.getBoundingClientRect().bottom>70)
+ pref.anchor=y>180&&visible?[visible.id,visible.getBoundingClientRect().top]:null
+}
+list.innerHTML=names.map((x,i)=>'<button class="navitem '+(i===chapter?'on':'')+'" data-ch="'+i+'"><span>'+(!i?'§':pad(i))+'</span>'+x+'</button>').join('')
+list.onclick=e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ closePanels()
+ if(+b.dataset.ch)$('#s'+b.dataset.ch).scrollIntoView()
+ else scrollTo(0,0)
+}
+function link(i,label){return '<button class="link" data-to="'+i+'">'+label+' ↗</button>'}
+const pair=(a,b)=>'<div class="pair">'+a+'<b>'+b+'</b></div>'
+function chart(i){
+ let x=''
+ if(i===55||i===60)x='<div class="ring"><span>90 / 10</span></div>'+pair('<i class="dot" style="--b:var(--navy)"></i>标普 500 指数基金','90%')+pair('<i class="dot" style="--b:var(--sky)"></i>美国短期政府证券','10%')+'<div class="quiet">按建议比例估算 · '+(i===55?'9,000 万 / 1,000 万':'1,800 万 / 200 万')+' 美元</div>'
+ if(i===53)x='假设年初市值 1 亿美元<label>净收益 <output id="net">120 万</output></label><input aria-label="净收益（万美元）" type="range" min="0" max="400" step="10" value="120" style="width:100%"><div id="pay"></div>'
+ if([79,114].includes(i))x=pair('1 股 A 类股','100%')+'<div class="bar"></div>'+pair('转换后 1,500 股 B 类股','15%')+'<div class="bar" style="width:15%"></div>以转换前票权为 100%'
+ if([67,70].includes(i))x=pair('苏珊基金会 · 期限示例','12 年')+'<div class="bar" style="width:60%"></div>'+pair('家族基金会 · 总体意愿','20 年')+'<div class="bar"></div><small>仅比较时长，起算点及适用财产不同。</small>'
+ if([63,64,66,68].includes(i))x='<div class="flow"><b>剩余遗产</b><div>'+link(66,'全部剩余股份及 1,000 万美元<br>↓ 家族基金会')+link(67,'其余财产<br>↓ 苏珊基金会或替代机构')+'</div></div>'
+ if([3,71,73,115,80].includes(i))x='三名执行人 ↓'+link(71,'家族基金会初任受托人或董事')+link(73,'持股表决 · 多数同意')+link(80,'争取两席 · 一人进入治理委员会')
+ if([24,25,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,46,47,48].includes(i))x='<details><summary>定额给付清单 · 美元</summary>'+rows.filter(r=>r.id>=24&&r.id<=48&&r.en.includes('$')).map(r=>link(r.id,({24:'合格员工每人',46:'贾因基金会',47:'子女每人',48:'九名亲属每人'}[r.id]||r.en.split('to ').pop().split(', if')[0])+' '+r.en.match(/\$[\d,]+/)[0])).join('')+'</details>'
+ return x?'<div class="chart">'+x+'</div>':''
+}
+function show(i,mark){
+ const [id,c,e,z,title,fact,logic,risk,related,ref]=note(i),r=byId(i)
+ detail.className='c'+c
+ detail.innerHTML='<div class="tag"><b>'+categories[c]+'</b><span>'+roman[r.ch]+' · '+names[r.ch]+'</span></div><h3>'+title+'</h3>'+chart(i)+'<h4>原文安排</h4><p>'+fact+'</p><h4>决策逻辑</h4><p>'+logic+'</p><h4>风险与边界</h4><p>'+risk+'</p><h4>关联阅读</h4>'+link(related,note(related)[4])+(ref!=null?'<a class="link" target="_blank" href="'+refs[ref][1]+'">'+refs[ref][0]+' ↗</a>':'')+'<small class="quiet">批注为研读分析，不代表立遗嘱人的自述。</small>'
+ if(i===53){const slider=$('#detail input');slider.oninput=()=>{let v=+slider.value;$('#net').value=v+' 万';$('#pay').innerHTML=pair('补足差额',Math.max(0,200-v)+' 万美元')+pair('全年合计',Math.max(200,v)+' 万美元')};slider.oninput()}
+ detail.scrollTop=0
+ $$('mark.active').forEach(m=>m.classList.remove('active'))
+ keepPosition(mark,()=>{
+  mark.classList.add('active')
+  side.classList.add('show')
+  if(innerWidth<=1150)shade.classList.add('show')
+ })
+}
+detail.onclick=e=>{const b=e.target.closest('[data-to]');if(b)jump(+b.dataset.to)}
+history.scrollRestoration='manual';mode(pref.mode);render()
+if(pref.anchor&&$('#'+pref.anchor[0]))scrollBy(0,$('#'+pref.anchor[0]).getBoundingClientRect().top-pref.anchor[1])
+else scrollTo(0,pref.pos)
+refresh();let timer
+addEventListener('scroll',()=>{refresh();clearTimeout(timer);timer=setTimeout(persist,200)},{passive:true})
+addEventListener('pagehide',persist)
+addEventListener('resize',()=>{if(innerWidth>800)nav.classList.remove('show')
+ shade.classList.toggle('show',nav.classList.contains('show')||(innerWidth<=1150&&side.classList.contains('show')))
+ refresh()})
+</script></body></html>

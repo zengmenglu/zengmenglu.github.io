@@ -195,6 +195,9 @@ def build(root, out, note_source):
         existing = root/name
         if existing.is_dir():
             shutil.copytree(existing, out/name)
+    will = Path('health/warren-buffett/will.html')
+    (out/will.parent).mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(root/will, out/will)
     shutil.copytree(SOURCE/'assets', out/'dream-assets')
     shutil.copytree(SOURCE/'static', out/'dream-assets', dirs_exist_ok=True)
     for code, books in library.items():
