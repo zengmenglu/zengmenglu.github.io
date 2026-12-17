@@ -36,11 +36,20 @@ def asset(path):
 
 
 def nav(active):
-    items = [('/', '首页', 'home'), ('/books/air/', '飞机绘本', 'air'),
-             ('/books/rail/', '火车绘本', 'rail'), ('/gitbook/', '笔记', 'notes')]
-    links = ''.join(f'<a href="{href}"{(" aria-current=\"page\"" if page == active else "")}>{label}</a>'
-                    for href, label, page in items)
-    return f'<header class="masthead"><a class="wordmark" href="/">梦空间</a><nav aria-label="主导航">{links}</nav></header>'
+    def link(href, label, page):
+        current = ' aria-current="page"' if page == active else ''
+        return f'<a href="{href}"{current}>{label}</a>'
+
+    categories = ''.join(link(f'/books/{code}/', series['name'], code)
+                         for code, series in SERIES.items())
+    return f'''<header class="masthead"><a class="wordmark" href="/">梦空间</a><nav aria-label="主导航">
+{link('/', '首页', 'home')}
+<details class="book-nav">
+  <summary>绘本<span aria-hidden="true">▾</span></summary>
+  <div class="book-links">{categories}</div>
+</details>
+{link('/gitbook/', '笔记', 'notes')}
+</nav></header>'''
 
 
 def document(title, name, body, script, head=''):

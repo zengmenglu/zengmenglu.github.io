@@ -1,5 +1,41 @@
 'use strict';
 
+const bookNav = document.querySelector('.book-nav');
+const summary = bookNav.querySelector('summary');
+let preview = false;
+
+function closeBooks() {
+  preview = false;
+  bookNav.open = false;
+}
+
+bookNav.addEventListener('mouseenter', () => {
+  if (!bookNav.open) {
+    preview = true;
+    bookNav.open = true;
+  }
+});
+bookNav.addEventListener('mouseleave', () => {
+  if (preview && !bookNav.querySelector('a:focus')) closeBooks();
+});
+summary.addEventListener('click', event => {
+  // Keep a hover preview open on the first click.
+  if (preview) event.preventDefault();
+  preview = false;
+});
+document.addEventListener('click', event => {
+  if (!bookNav.contains(event.target)) closeBooks();
+});
+bookNav.addEventListener('focusout', event => {
+  if (!bookNav.contains(event.relatedTarget)) closeBooks();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && bookNav.open) {
+    if (bookNav.matches(':focus-within')) summary.focus();
+    closeBooks();
+  }
+});
+
 const sectionStateKey = 'dream-space:home-return';
 const home = document.body.classList.contains('home');
 const strips = [...document.querySelectorAll('.strip')];
